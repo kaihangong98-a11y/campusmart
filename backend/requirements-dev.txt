@@ -1,0 +1,6 @@
+# 无数据库环境的本地演示/自测依赖（可选）：
+#   CM_TEST_MEMORY=1 python scripts/run_memory.py   —— mongomock + fakeredis 内存替身
+# 正式 Ubuntu 环境（连接真实 MongoDB + Redis）不需要安装这些包。
+-r requirements.txt
+mongomock>=4.1            # 实测 4.3.0
+fakeredis>=2.20           # 实测 2.42.0

@@ -1,0 +1,63 @@
+{
+  "generated_at": "2026-12-29T02:04:46+00:00",
+  "mode": "memory（mongomock + fakeredis，仅供可复现基准；正式环境为 Ubuntu + MongoDB + Redis）",
+  "dataset": {
+    "history_orders": 2000,
+    "users": 2009,
+    "orders": 2000,
+    "order_lines": 3494,
+    "refunds": 152
+  },
+  "reconcile": {
+    "range": {
+      "pay_from": "2026-09-01",
+      "pay_to": "2026-09-30",
+      "cutoff": "2026-10-01T00:00:00+08:00"
+    },
+    "orders_in_range": 288,
+    "rounds": 15,
+    "baseline": {
+      "queries_per_request": "1（订单）+ N（逐单退款）= 1 + 订单数",
+      "avg_ms": 99.12,
+      "min_ms": 56.7,
+      "max_ms": 131.68,
+      "result": {
+        "paid_total": 3230400,
+        "cum_refund_total": 158044,
+        "net_total": 3072356
+      }
+    },
+    "optimized": {
+      "queries_per_request": "2（订单 1 次 + 退款按 2000 单 $in 分批 1 次）",
+      "first_call_ms": 25.25,
+      "avg_ms": 24.28,
+      "min_ms": 20.58,
+      "max_ms": 28.16,
+      "result": {
+        "paid_total": 3230400,
+        "cum_refund_total": 158044,
+        "net_total": 3072356
+      }
+    },
+    "consistent": true
+  },
+  "stock_cache": {
+    "sku_id": "K001",
+    "sku_name": "高等数学（第八版）上册",
+    "rounds": 300,
+    "key": "stock:sku:K001",
+    "ttl_seconds": 120,
+    "cache_miss": {
+      "avg_ms": 0.0918,
+      "p95_ms": 0.1384,
+      "cache_hit": false,
+      "source": "mongo"
+    },
+    "cache_hit": {
+      "avg_ms": 0.0369,
+      "p95_ms": 0.0532,
+      "cache_hit": true,
+      "source": "redis"
+    }
+  }
+}

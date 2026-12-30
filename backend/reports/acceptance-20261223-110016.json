@@ -1,0 +1,100 @@
+{
+  "base": "http://127.0.0.1:8000",
+  "tag": "11001476",
+  "ran_at": "2026-12-23T11:00:16.671526",
+  "memory_mode": true,
+  "transactions": false,
+  "timings": {},
+  "results": [
+    {
+      "code": "auth",
+      "title": "邮箱验证码（Redis 5 分钟、一次性）与注册唯一性",
+      "passed": true,
+      "duration_ms": 95
+    },
+    {
+      "code": "AT01",
+      "title": "发布与改价（历史快照、独立调价、版本冲突）",
+      "passed": true,
+      "duration_ms": 134
+    },
+    {
+      "code": "AT02",
+      "title": "选购与核价（库存变化提示、只结算勾选行）",
+      "passed": true,
+      "duration_ms": 123
+    },
+    {
+      "code": "AT03",
+      "title": "跨店支付与优惠分摊（0.33/0.33/0.34、54/36）",
+      "passed": false,
+      "error": "KeyError: 'promo_id'"
+    },
+    {
+      "code": "AT03b",
+      "title": "跨店支付 60/40 优惠 10 元 → 54/36",
+      "passed": true,
+      "duration_ms": 48
+    },
+    {
+      "code": "AT04",
+      "title": "并发购买与重试（唯一有效结果、幂等、提交标识冲突）",
+      "passed": false,
+      "error": "沿用原提交标识改数量被拒绝并提示重新核价：期望 code=SUBMIT_ID_CONFLICT，实际 REQUOTE_REQUIRED，{\"code\": \"REQUOTE_REQUIRED\", \"message\": \"部分商品已失效或不可结算，请核对最新核价结果后再确认\", \"data\": {\"quote\": {\"lines\": [], \"groups\": [], \"issues\": [{\"sku_id\": \"K499941cc4d4944\", \"store_id\": \"S001\", \"store_name\": \"知行书店\", \"sku_name\": \"AT04限量帆布包11001476\", \"attrs_text\": \"批次=11001476\", \"requested_qty\": 2, \"available_qty\": 0, \"billable_qty\": 0, \"code\": \"STOCK_EMPTY\", \"message\": \"店铺「知行书店」的「AT04限量帆布包11001476（批次=11001476）」已售罄\""
+    },
+    {
+      "code": "AT05",
+      "title": "自提交付（凭证、重复核销、取消一行后只领剩余行）",
+      "passed": true,
+      "duration_ms": 207
+    },
+    {
+      "code": "AT06",
+      "title": "缺货撤销（净额 54、重复不退款、先交付转售后）",
+      "passed": false,
+      "error": "KeyError: 'net_amount'"
+    },
+    {
+      "code": "AT07",
+      "title": "退货申请（整行退 54、破损不增可售、分步状态）",
+      "passed": true,
+      "duration_ms": 248
+    },
+    {
+      "code": "AT08/S6",
+      "title": "分店对账与跨日退款交付冲突（截止时点复算）",
+      "passed": false,
+      "error": "KeyError: 'net_amount'"
+    },
+    {
+      "code": "AT09",
+      "title": "售后争议复核（改判/维持、不立即退款、不新增售后单）",
+      "passed": true,
+      "duration_ms": 275
+    },
+    {
+      "code": "AT10",
+      "title": "库存盘点（盘亏、盘点期间交易须复点）",
+      "passed": false,
+      "error": "返回最新账面 3 件与期间变动（销售 1 件）"
+    },
+    {
+      "code": "权限",
+      "title": "角色权限隔离、字段裁剪与身份切换",
+      "passed": true,
+      "duration_ms": 184
+    },
+    {
+      "code": "媒体/缓存",
+      "title": "多模态权限与失效提示、Redis 可售状态缓存失效",
+      "passed": true,
+      "duration_ms": 92
+    },
+    {
+      "code": "对账/规模",
+      "title": "数据规模、履约统计、整月对账、暂停营业",
+      "passed": false,
+      "error": "KeyError: 'days'"
+    }
+  ]
+}

@@ -1,0 +1,3771 @@
+{
+ "me_buyer": {
+  "actor": {
+   "user_id": "U-DEMO-01",
+   "username": "buyer1",
+   "name": "林小满",
+   "role": "buyer",
+   "role_label": "买家",
+   "roles": [
+    "buyer"
+   ],
+   "store_id": null,
+   "store_name": null,
+   "campus": "东校区"
+  },
+  "user": {
+   "user_id": "U-DEMO-01",
+   "username": "buyer1",
+   "name": "林小满",
+   "email": "buyer1@campusmart.test",
+   "campus": "东校区",
+   "roles": [
+    "buyer"
+   ],
+   "store_ids": [],
+   "created_at": "2026-08-25T03:02:55Z"
+  },
+  "available_roles": [
+   {
+    "role": "buyer",
+    "label": "买家",
+    "store_id": null,
+    "store_name": null
+   }
+  ]
+ },
+ "skus": {
+  "items": [
+   {
+    "sku_id": "K23aa7125110347",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "store_status": "open",
+    "store_campus": "东校区",
+    "pickup_point": "东校区图书馆一层大厅服务台",
+    "name": "AT10保温杯11030370",
+    "category": "测试商品",
+    "attrs": {
+     "批次": "11030370"
+    },
+    "attrs_text": "批次=11030370",
+    "price": 5000,
+    "stock": 3,
+    "status": "on_sale",
+    "status_label": "在售",
+    "media_ids": [],
+    "cover_media_id": null,
+    "sold_count": 2,
+    "version": 1,
+    "created_at": "2026-12-23T03:03:07Z",
+    "updated_at": "2026-12-23T03:03:07Z",
+    "updated_by": "周明",
+    "stock_cache": {
+     "cache_hit": false,
+     "source": "mongo",
+     "cached_stock": 3,
+     "cached_at": "2026-12-23T03:03:33+00:00",
+     "ttl_seconds": 0
+    }
+   },
+   {
+    "sku_id": "K2a1147a2dcec42",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "store_status": "open",
+    "store_campus": "东校区",
+    "pickup_point": "东校区图书馆一层大厅服务台",
+    "name": "AT07台灯11030370",
+    "category": "生活用品",
+    "attrs": {
+     "颜色": "米白",
+     "批次": "11030370"
+    },
+    "attrs_text": "颜色=米白｜批次=11030370",
+    "price": 2700,
+    "stock": 8,
+    "status": "on_sale",
+    "status_label": "在售",
+    "media_ids": [],
+    "cover_media_id": null,
+    "sold_count": 2,
+    "version": 1,
+    "created_at": "2026-12-23T03:03:05Z",
+    "updated_at": "2026-12-23T03:03:05Z",
+    "updated_by": "周明",
+    "stock_cache": {
+     "cache_hit": true,
+     "source": "redis",
+     "cached_stock": 8,
+     "cached_at": "2026-12-23T03:03:05+00:00",
+     "ttl_seconds": 0
+    }
+   }
+  ],
+  "total": 63,
+  "page": 1,
+  "size": 2,
+  "pages": 32,
+  "categories": [
+   "教材",
+   "数码配件",
+   "文具",
+   "测试商品",
+   "生活用品"
+  ],
+  "stores": [
+   {
+    "store_id": "S001",
+    "name": "知行书店",
+    "campus": "东校区",
+    "status": "open",
+    "status_label": "营业中",
+    "pickup_point": "东校区图书馆一层大厅服务台",
+    "delivery_modes": [
+     "pickup",
+     "delivery"
+    ],
+    "description": "教材、教辅与文具，开学季备货充足。"
+   },
+   {
+    "store_id": "S002",
+    "name": "拾光数码",
+    "campus": "东校区",
+    "status": "open",
+    "status_label": "营业中",
+    "pickup_point": "东校区学生活动中心西门取货点",
+    "delivery_modes": [
+     "pickup",
+     "delivery"
+    ],
+    "description": "数码配件与宿舍数码好物。"
+   },
+   {
+    "store_id": "S003",
+    "name": "栖木生活馆",
+    "campus": "西校区",
+    "status": "open",
+    "status_label": "营业中",
+    "pickup_point": "西校区第三食堂南侧服务点",
+    "delivery_modes": [
+     "pickup",
+     "delivery"
+    ],
+    "description": "生活用品与日用百货。"
+   }
+  ]
+ },
+ "stores": {
+  "items": [
+   {
+    "store_id": "S001",
+    "name": "知行书店",
+    "campus": "东校区",
+    "status": "open",
+    "status_label": "营业中",
+    "pickup_point": "东校区图书馆一层大厅服务台",
+    "delivery_modes": [
+     "pickup",
+     "delivery"
+    ],
+    "description": "教材、教辅与文具，开学季备货充足。"
+   },
+   {
+    "store_id": "S002",
+    "name": "拾光数码",
+    "campus": "东校区",
+    "status": "open",
+    "status_label": "营业中",
+    "pickup_point": "东校区学生活动中心西门取货点",
+    "delivery_modes": [
+     "pickup",
+     "delivery"
+    ],
+    "description": "数码配件与宿舍数码好物。"
+   },
+   {
+    "store_id": "S003",
+    "name": "栖木生活馆",
+    "campus": "西校区",
+    "status": "open",
+    "status_label": "营业中",
+    "pickup_point": "西校区第三食堂南侧服务点",
+    "delivery_modes": [
+     "pickup",
+     "delivery"
+    ],
+    "description": "生活用品与日用百货。"
+   }
+  ]
+ },
+ "promos": {
+  "items": [
+   {
+    "promo_id": "P001",
+    "name": "开学季·跨店满100减10",
+    "threshold": 10000,
+    "reduce": 1000,
+    "description": "全平台跨店通用：满 ¥100.00 减 ¥10.00（结算时选择使用）",
+    "start_at": "2025-12-31T16:00:00Z",
+    "end_at": "2027-12-31T15:59:59Z"
+   },
+   {
+    "promo_id": "P002",
+    "name": "文具满30减1",
+    "threshold": 3000,
+    "reduce": 100,
+    "description": "满 ¥30.00 减 ¥1.00（优惠按行原价占比分摊，前几行向下取整，余数归最后一行）",
+    "start_at": "2025-12-31T16:00:00Z",
+    "end_at": "2027-12-31T15:59:59Z"
+   }
+  ]
+ },
+ "cart": {
+  "items": [
+   {
+    "sku_id": "K3415ca0796464c",
+    "qty": 1,
+    "selected": false,
+    "valid": true,
+    "name": "AT02气泡水11030370",
+    "attrs_text": "批次=11030370",
+    "category": "测试商品",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "store_status": "open",
+    "sku_status": "on_sale",
+    "image_media_id": null,
+    "ref_price": 800,
+    "price": 800,
+    "price_changed": false,
+    "stock": 5,
+    "subtotal_estimate": 800,
+    "issues": []
+   },
+   {
+    "sku_id": "K001",
+    "qty": 1,
+    "selected": true,
+    "valid": true,
+    "name": "高等数学（第八版）上册",
+    "attrs_text": "版本=第八版｜册次=上册",
+    "category": "教材",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "store_status": "open",
+    "sku_status": "on_sale",
+    "image_media_id": "MDK001_1",
+    "ref_price": 6000,
+    "price": 6000,
+    "price_changed": false,
+    "stock": 39,
+    "subtotal_estimate": 6000,
+    "issues": []
+   }
+  ],
+  "count": 2,
+  "selected_count": 1,
+  "estimated_original": 6000,
+  "available_promos": [
+   {
+    "_id": "P002",
+    "promo_id": "P002",
+    "name": "文具满30减1",
+    "threshold": 3000,
+    "reduce": 100
+   }
+  ],
+  "message": "已加入购物车"
+ },
+ "cart_get": {
+  "items": [
+   {
+    "sku_id": "K3415ca0796464c",
+    "qty": 1,
+    "selected": false,
+    "valid": true,
+    "name": "AT02气泡水11030370",
+    "attrs_text": "批次=11030370",
+    "category": "测试商品",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "store_status": "open",
+    "sku_status": "on_sale",
+    "image_media_id": null,
+    "ref_price": 800,
+    "price": 800,
+    "price_changed": false,
+    "stock": 5,
+    "subtotal_estimate": 800,
+    "issues": []
+   },
+   {
+    "sku_id": "K001",
+    "qty": 1,
+    "selected": true,
+    "valid": true,
+    "name": "高等数学（第八版）上册",
+    "attrs_text": "版本=第八版｜册次=上册",
+    "category": "教材",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "store_status": "open",
+    "sku_status": "on_sale",
+    "image_media_id": "MDK001_1",
+    "ref_price": 6000,
+    "price": 6000,
+    "price_changed": false,
+    "stock": 39,
+    "subtotal_estimate": 6000,
+    "issues": []
+   }
+  ],
+  "count": 2,
+  "selected_count": 1,
+  "estimated_original": 6000,
+  "available_promos": [
+   {
+    "_id": "P002",
+    "promo_id": "P002",
+    "name": "文具满30减1",
+    "threshold": 3000,
+    "reduce": 100
+   }
+  ]
+ },
+ "preview": {
+  "quote": {
+   "lines": [
+    {
+     "sku_id": "K001",
+     "store_id": "S001",
+     "store_name": "知行书店",
+     "name": "高等数学（第八版）上册",
+     "attrs_text": "版本=第八版｜册次=上册",
+     "category": "教材",
+     "unit_price": 6000,
+     "qty": 1,
+     "requested_qty": 1,
+     "original_amount": 6000,
+     "ref_price": 6000,
+     "price_changed": false,
+     "stock_available": 39,
+     "image_media_id": "MDK001_1",
+     "discount_share": 600,
+     "paid_amount": 5400,
+     "seq": 1,
+     "status": "ok"
+    },
+    {
+     "sku_id": "K013",
+     "store_id": "S002",
+     "store_name": "拾光数码",
+     "name": "无线蓝牙耳机",
+     "attrs_text": "颜色=云白",
+     "category": "数码配件",
+     "unit_price": 4000,
+     "qty": 1,
+     "requested_qty": 1,
+     "original_amount": 4000,
+     "ref_price": null,
+     "price_changed": false,
+     "stock_available": 24,
+     "image_media_id": "MDK013_1",
+     "discount_share": 400,
+     "paid_amount": 3600,
+     "seq": 2,
+     "status": "ok"
+    }
+   ],
+   "groups": [
+    {
+     "store_id": "S001",
+     "store_name": "知行书店",
+     "campus": "东校区",
+     "pickup_point": "东校区图书馆一层大厅服务台",
+     "delivery_modes": [
+      "pickup",
+      "delivery"
+     ],
+     "available_modes": [
+      "pickup",
+      "delivery"
+     ],
+     "delivery_mode": "pickup",
+     "subtotal_original": 6000,
+     "subtotal_discount": 600,
+     "subtotal_paid": 5400,
+     "qty": 1,
+     "lines": [
+      {
+       "sku_id": "K001",
+       "store_id": "S001",
+       "store_name": "知行书店",
+       "name": "高等数学（第八版）上册",
+       "attrs_text": "版本=第八版｜册次=上册",
+       "category": "教材",
+       "unit_price": 6000,
+       "qty": 1,
+       "requested_qty": 1,
+       "original_amount": 6000,
+       "ref_price": 6000,
+       "price_changed": false,
+       "stock_available": 39,
+       "image_media_id": "MDK001_1",
+       "discount_share": 600,
+       "paid_amount": 5400,
+       "seq": 1,
+       "status": "ok"
+      }
+     ]
+    },
+    {
+     "store_id": "S002",
+     "store_name": "拾光数码",
+     "campus": "东校区",
+     "pickup_point": "东校区学生活动中心西门取货点",
+     "delivery_modes": [
+      "pickup",
+      "delivery"
+     ],
+     "available_modes": [
+      "pickup",
+      "delivery"
+     ],
+     "delivery_mode": "pickup",
+     "subtotal_original": 4000,
+     "subtotal_discount": 400,
+     "subtotal_paid": 3600,
+     "qty": 1,
+     "lines": [
+      {
+       "sku_id": "K013",
+       "store_id": "S002",
+       "store_name": "拾光数码",
+       "name": "无线蓝牙耳机",
+       "attrs_text": "颜色=云白",
+       "category": "数码配件",
+       "unit_price": 4000,
+       "qty": 1,
+       "requested_qty": 1,
+       "original_amount": 4000,
+       "ref_price": null,
+       "price_changed": false,
+       "stock_available": 24,
+       "image_media_id": "MDK013_1",
+       "discount_share": 400,
+       "paid_amount": 3600,
+       "seq": 2,
+       "status": "ok"
+      }
+     ]
+    }
+   ],
+   "issues": [],
+   "totals": {
+    "original": 10000,
+    "discount": 1000,
+    "payable": 9000,
+    "qty": 2,
+    "line_count": 2
+   },
+   "promo": {
+    "_id": "P001",
+    "promo_id": "P001",
+    "name": "开学季·跨店满100减10",
+    "threshold": 10000,
+    "reduce": 1000
+   },
+   "available_promos": [
+    {
+     "_id": "P001",
+     "promo_id": "P001",
+     "name": "开学季·跨店满100减10",
+     "threshold": 10000,
+     "reduce": 1000
+    },
+    {
+     "_id": "P002",
+     "promo_id": "P002",
+     "name": "文具满30减1",
+     "threshold": 3000,
+     "reduce": 100
+    }
+   ],
+   "quote_hash": "8e58108182b76d6bd29863f5b663dc34fa0dc77f779c31f152c6d9aa0ba7220b",
+   "generated_at": "2026-12-23T03:03:33+00:00",
+   "has_blocking": false,
+   "delivery_choices": {
+    "S001": "pickup",
+    "S002": "pickup"
+   }
+  },
+  "checked_at": "2026-12-23T03:03:33+00:00"
+ },
+ "orders": {
+  "items": [
+   {
+    "order_id": "O8e40793bbeda49",
+    "status": "paid",
+    "status_label": "已付款",
+    "pay_status": "paid",
+    "pay_status_label": "已支付",
+    "created_at": "2026-12-25T01:00:00Z",
+    "pay_time": "2026-12-25T01:00:00Z",
+    "pay_date": "2026-12-25",
+    "total_original": 10000,
+    "discount_total": 1000,
+    "paid_amount": 9000,
+    "refunded_total": 0,
+    "net_amount": 9000,
+    "promo": {
+     "_id": "P001",
+     "promo_id": "P001",
+     "name": "开学季·跨店满100减10",
+     "threshold": 10000,
+     "reduce": 1000
+    },
+    "line_count": 2,
+    "last_pay_error": null,
+    "close_reason_label": null,
+    "store_names": [
+     "知行书店",
+     "拾光数码"
+    ],
+    "sub_statuses": [
+     {
+      "store_name": "知行书店",
+      "fulfill_status": "delivered",
+      "fulfill_status_label": "已交付"
+     },
+     {
+      "store_name": "拾光数码",
+      "fulfill_status": "delivered",
+      "fulfill_status_label": "已交付"
+     }
+    ],
+    "lines_preview": [
+     {
+      "name": "S6二组甲店教材11030370",
+      "attrs_text": "批次=11030370",
+      "qty": 1,
+      "image_media_id": null,
+      "fulfill_status": "delivered"
+     },
+     {
+      "name": "S6二组乙店耳机11030370",
+      "attrs_text": "批次=11030370",
+      "qty": 1,
+      "image_media_id": null,
+      "fulfill_status": "delivered"
+     }
+    ]
+   },
+   {
+    "order_id": "O5c20a99041d44c",
+    "status": "partially_refunded",
+    "status_label": "部分退款",
+    "pay_status": "paid",
+    "pay_status_label": "已支付",
+    "created_at": "2026-12-24T02:00:00Z",
+    "pay_time": "2026-12-24T02:00:00Z",
+    "pay_date": "2026-12-24",
+    "total_original": 10000,
+    "discount_total": 1000,
+    "paid_amount": 9000,
+    "refunded_total": 3600,
+    "net_amount": 5400,
+    "promo": {
+     "_id": "P001",
+     "promo_id": "P001",
+     "name": "开学季·跨店满100减10",
+     "threshold": 10000,
+     "reduce": 1000
+    },
+    "line_count": 2,
+    "last_pay_error": null,
+    "close_reason_label": null,
+    "store_names": [
+     "知行书店",
+     "拾光数码"
+    ],
+    "sub_statuses": [
+     {
+      "store_name": "知行书店",
+      "fulfill_status": "delivered",
+      "fulfill_status_label": "已交付"
+     },
+     {
+      "store_name": "拾光数码",
+      "fulfill_status": "cancelled",
+      "fulfill_status_label": "已取消"
+     }
+    ],
+    "lines_preview": [
+     {
+      "name": "S6甲店教材11030370",
+      "attrs_text": "批次=11030370",
+      "qty": 1,
+      "image_media_id": null,
+      "fulfill_status": "delivered"
+     },
+     {
+      "name": "S6乙店耳机11030370",
+      "attrs_text": "批次=11030370",
+      "qty": 1,
+      "image_media_id": null,
+      "fulfill_status": "cancelled"
+     }
+    ]
+   }
+  ],
+  "total": 24,
+  "page": 1,
+  "size": 2,
+  "pages": 12
+ },
+ "order_detail": {
+  "view": "buyer",
+  "order_id": "O8e40793bbeda49",
+  "_id": "O8e40793bbeda49",
+  "buyer_id": "U-DEMO-01",
+  "buyer_name": "林小满",
+  "campus": "东校区",
+  "status": "paid",
+  "status_label": "已付款",
+  "pay_status": "paid",
+  "pay_status_label": "已支付",
+  "pay_time": "2026-12-25T01:00:00Z",
+  "pay_date": "2026-12-25",
+  "created_at": "2026-12-25T01:00:00Z",
+  "closed_at": null,
+  "close_reason": null,
+  "close_reason_label": null,
+  "close_reason_detail": null,
+  "last_pay_error": null,
+  "promo": {
+   "_id": "P001",
+   "promo_id": "P001",
+   "name": "开学季·跨店满100减10",
+   "threshold": 10000,
+   "reduce": 1000
+  },
+  "total_original": 10000,
+  "discount_total": 1000,
+  "paid_amount": 9000,
+  "refunded_total": 0,
+  "net_amount": 9000,
+  "line_count": 2,
+  "submit_id": "88f2ac28551e458394b6626d7e995e57",
+  "sub_orders": [
+   {
+    "_id": "SO350fc075cf2147",
+    "sub_id": "SO350fc075cf2147",
+    "order_id": "O8e40793bbeda49",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "buyer_id": "U-DEMO-01",
+    "buyer_name": "林小满",
+    "campus": "东校区",
+    "delivery_mode": "pickup",
+    "delivery_mode_label": "自提",
+    "pickup_point": "东校区图书馆一层大厅服务台",
+    "fulfill_status": "delivered",
+    "fulfill_status_label": "已交付",
+    "paid_amount": 5400,
+    "line_count": 1,
+    "version": 3,
+    "pay_time": "2026-12-25T01:00:00Z",
+    "pay_date": "2026-12-25",
+    "delivered_at": "2026-12-25T01:00:00Z",
+    "delivered_by_name": "周明",
+    "created_at": "2026-12-25T01:00:00Z",
+    "lines": [
+     {
+      "line_id": "Lf48c202857ed43",
+      "order_id": "O8e40793bbeda49",
+      "sub_id": "SO350fc075cf2147",
+      "seq": 1,
+      "store_id": "S001",
+      "store_name": "知行书店",
+      "sku_id": "K06eb5a8b1f3443",
+      "name": "S6二组甲店教材11030370",
+      "name_snapshot": "S6二组甲店教材11030370",
+      "attrs_text": "批次=11030370",
+      "category": "测试商品",
+      "image_media_id": null,
+      "unit_price": 6000,
+      "qty": 1,
+      "original_amount": 6000,
+      "discount_share": 600,
+      "paid_amount": 5400,
+      "fulfill_status": "delivered",
+      "fulfill_status_label": "已交付",
+      "after_sale_id": null,
+      "after_sale_status": null,
+      "after_sale_status_label": null,
+      "refunded_amount": 0,
+      "refund_status": null,
+      "refund_id": null,
+      "cancel_reason": null,
+      "cancelled_at": null,
+      "cancelled_by_name": null,
+      "delivered_at": "2026-12-25T01:00:00Z",
+      "delivered_by_name": "周明",
+      "pay_time": "2026-12-25T01:00:00Z",
+      "created_at": "2026-12-25T01:00:00Z"
+     }
+    ],
+    "pickup_code": "416127",
+    "deliveries": [
+     {
+      "delivery_id": "DLd998ef4d79cb4e",
+      "at": "2026-12-25T01:00:00Z",
+      "operator_name": "周明",
+      "line_ids": [
+       "Lf48c202857ed43"
+      ],
+      "mode": "pickup"
+     }
+    ]
+   },
+   {
+    "_id": "SOa6abe2753e464e",
+    "sub_id": "SOa6abe2753e464e",
+    "order_id": "O8e40793bbeda49",
+    "store_id": "S002",
+    "store_name": "拾光数码",
+    "buyer_id": "U-DEMO-01",
+    "buyer_name": "林小满",
+    "campus": "东校区",
+    "delivery_mode": "pickup",
+    "delivery_mode_label": "自提",
+    "pickup_point": "东校区学生活动中心西门取货点",
+    "fulfill_status": "delivered",
+    "fulfill_status_label": "已交付",
+    "paid_amount": 3600,
+    "line_count": 1,
+    "version": 3,
+    "pay_time": "2026-12-25T01:00:00Z",
+    "pay_date": "2026-12-25",
+    "delivered_at": "2026-12-25T01:00:00Z",
+    "delivered_by_name": "苏晴",
+    "created_at": "2026-12-25T01:00:00Z",
+    "lines": [
+     {
+      "line_id": "Le744aab85ea341",
+      "order_id": "O8e40793bbeda49",
+      "sub_id": "SOa6abe2753e464e",
+      "seq": 2,
+      "store_id": "S002",
+      "store_name": "拾光数码",
+      "sku_id": "K83c29e4b7ad249",
+      "name": "S6二组乙店耳机11030370",
+      "name_snapshot": "S6二组乙店耳机11030370",
+      "attrs_text": "批次=11030370",
+      "category": "测试商品",
+      "image_media_id": null,
+      "unit_price": 4000,
+      "qty": 1,
+      "original_amount": 4000,
+      "discount_share": 400,
+      "paid_amount": 3600,
+      "fulfill_status": "delivered",
+      "fulfill_status_label": "已交付",
+      "after_sale_id": null,
+      "after_sale_status": null,
+      "after_sale_status_label": null,
+      "refunded_amount": 0,
+      "refund_status": null,
+      "refund_id": null,
+      "cancel_reason": null,
+      "cancelled_at": null,
+      "cancelled_by_name": null,
+      "delivered_at": "2026-12-25T01:00:00Z",
+      "delivered_by_name": "苏晴",
+      "pay_time": "2026-12-25T01:00:00Z",
+      "created_at": "2026-12-25T01:00:00Z"
+     }
+    ],
+    "pickup_code": "834502",
+    "deliveries": [
+     {
+      "delivery_id": "DLe4ebcc894ea54e",
+      "at": "2026-12-25T01:00:00Z",
+      "operator_name": "苏晴",
+      "line_ids": [
+       "Le744aab85ea341"
+      ],
+      "mode": "pickup"
+     }
+    ]
+   }
+  ],
+  "refunds": [],
+  "after_sales": [],
+  "timeline": [
+   {
+    "at": "2026-12-25T01:00:00Z",
+    "obj_type": "order",
+    "obj_id": "O8e40793bbeda49",
+    "action": "submit",
+    "from_status": null,
+    "to_status": "pending_payment",
+    "operator_name": "林小满",
+    "role": "buyer",
+    "reason": null,
+    "extra": {
+     "paid_amount": 9000,
+     "submit_id": "88f2ac28551e458394b6626d7e995e57",
+     "line_count": 2
+    }
+   },
+   {
+    "at": "2026-12-25T01:00:00Z",
+    "obj_type": "order",
+    "obj_id": "O8e40793bbeda49",
+    "action": "pay_success",
+    "from_status": "pending_payment",
+    "to_status": "paid",
+    "operator_name": "林小满",
+    "role": "buyer",
+    "reason": null,
+    "extra": {
+     "amount": 9000,
+     "payment_id": "PAY7ea0bc8adf2046",
+     "pay_date": "2026-12-25"
+    }
+   },
+   {
+    "at": "2026-12-25T01:00:00Z",
+    "obj_type": "order_line",
+    "obj_id": "Lf48c202857ed43",
+    "action": "pay",
+    "from_status": "pending_payment",
+    "to_status": "pending_delivery",
+    "operator_name": "林小满",
+    "role": "buyer",
+    "reason": null,
+    "extra": {}
+   },
+   {
+    "at": "2026-12-25T01:00:00Z",
+    "obj_type": "order_line",
+    "obj_id": "Le744aab85ea341",
+    "action": "pay",
+    "from_status": "pending_payment",
+    "to_status": "pending_delivery",
+    "operator_name": "林小满",
+    "role": "buyer",
+    "reason": null,
+    "extra": {}
+   },
+   {
+    "at": "2026-12-25T01:00:00Z",
+    "obj_type": "order_line",
+    "obj_id": "Le744aab85ea341",
+    "action": "deliver",
+    "from_status": "pending_delivery",
+    "to_status": "delivered",
+    "operator_name": "苏晴",
+    "role": "merchant",
+    "reason": null,
+    "extra": {
+     "delivery_id": "DLe4ebcc894ea54e",
+     "sub_id": "SOa6abe2753e464e"
+    }
+   },
+   {
+    "at": "2026-12-25T01:00:00Z",
+    "obj_type": "sub_order",
+    "obj_id": "SOa6abe2753e464e",
+    "action": "deliver",
+    "from_status": "pending_delivery",
+    "to_status": "delivered",
+    "operator_name": "苏晴",
+    "role": "merchant",
+    "reason": null,
+    "extra": {
+     "delivery_id": "DLe4ebcc894ea54e",
+     "line_ids": [
+      "Le744aab85ea341"
+     ]
+    }
+   },
+   {
+    "at": "2026-12-25T01:00:00Z",
+    "obj_type": "order_line",
+    "obj_id": "Lf48c202857ed43",
+    "action": "deliver",
+    "from_status": "pending_delivery",
+    "to_status": "delivered",
+    "operator_name": "周明",
+    "role": "merchant",
+    "reason": null,
+    "extra": {
+     "delivery_id": "DLd998ef4d79cb4e",
+     "sub_id": "SO350fc075cf2147"
+    }
+   },
+   {
+    "at": "2026-12-25T01:00:00Z",
+    "obj_type": "sub_order",
+    "obj_id": "SO350fc075cf2147",
+    "action": "deliver",
+    "from_status": "pending_delivery",
+    "to_status": "delivered",
+    "operator_name": "周明",
+    "role": "merchant",
+    "reason": null,
+    "extra": {
+     "delivery_id": "DLd998ef4d79cb4e",
+     "line_ids": [
+      "Lf48c202857ed43"
+     ]
+    }
+   }
+  ],
+  "actions": {
+   "can_pay": false,
+   "can_close": false,
+   "can_confirm": true
+  }
+ },
+ "notifications": {
+  "items": [
+   {
+    "notification_id": "Nd3ca6857d2464b",
+    "title": "订单已交付",
+    "body": "店铺「知行书店」已交付订单 O8e40793bbeda49 中的 1 件商品，可在订单详情查看交付记录。",
+    "kind": "order",
+    "link": "#/orders/O8e40793bbeda49",
+    "ref_type": "order",
+    "ref_id": "O8e40793bbeda49",
+    "created_at": "2026-12-25T01:00:00Z",
+    "read": false
+   },
+   {
+    "notification_id": "N91cf82f9e46e4b",
+    "title": "订单已交付",
+    "body": "店铺「拾光数码」已交付订单 O8e40793bbeda49 中的 1 件商品，可在订单详情查看交付记录。",
+    "kind": "order",
+    "link": "#/orders/O8e40793bbeda49",
+    "ref_type": "order",
+    "ref_id": "O8e40793bbeda49",
+    "created_at": "2026-12-25T01:00:00Z",
+    "read": false
+   },
+   {
+    "notification_id": "N815df53dd03d42",
+    "title": "支付成功",
+    "body": "订单 O8e40793bbeda49 实付 ¥90.00，商家正在备货，可在订单详情查看取货凭证。",
+    "kind": "order",
+    "link": "#/orders/O8e40793bbeda49",
+    "ref_type": "order",
+    "ref_id": "O8e40793bbeda49",
+    "created_at": "2026-12-25T01:00:00Z",
+    "read": false
+   },
+   {
+    "notification_id": "N0c040127037d40",
+    "title": "商家缺货撤销与退款",
+    "body": "店铺「拾光数码」因「次日盘点确认缺货」取消了订单 O5c20a99041d44c 中的「S6乙店耳机11030370（批次=11030370）」，按原实付退款 ¥36.00。主单实收 ¥90.00，已退 ¥36.00，净额 ¥54.00。",
+    "kind": "refund",
+    "link": "#/orders/O5c20a99041d44c",
+    "ref_type": "order",
+    "ref_id": "O5c20a99041d44c",
+    "created_at": "2026-12-25T01:00:00Z",
+    "read": false
+   },
+   {
+    "notification_id": "Ncf9b985ee3eb47",
+    "title": "支付成功",
+    "body": "订单 O5c20a99041d44c 实付 ¥90.00，商家正在备货，可在订单详情查看取货凭证。",
+    "kind": "order",
+    "link": "#/orders/O5c20a99041d44c",
+    "ref_type": "order",
+    "ref_id": "O5c20a99041d44c",
+    "created_at": "2026-12-24T02:00:00Z",
+    "read": false
+   },
+   {
+    "notification_id": "N4c5f7908e6f640",
+    "title": "订单已交付",
+    "body": "店铺「知行书店」已交付订单 O5c20a99041d44c 中的 1 件商品，可在订单详情查看交付记录。",
+    "kind": "order",
+    "link": "#/orders/O5c20a99041d44c",
+    "ref_type": "order",
+    "ref_id": "O5c20a99041d44c",
+    "created_at": "2026-12-24T02:00:00Z",
+    "read": false
+   },
+   {
+    "notification_id": "N97edf60c6f4449",
+    "title": "支付成功",
+    "body": "订单 O9791719ee5d74e 实付 ¥50.00，商家正在备货，可在订单详情查看取货凭证。",
+    "kind": "order",
+    "link": "#/orders/O9791719ee5d74e",
+    "ref_type": "order",
+    "ref_id": "O9791719ee5d74e",
+    "created_at": "2026-12-23T03:03:07Z",
+    "read": false
+   },
+   {
+    "notification_id": "N751da672009344",
+    "title": "支付成功",
+    "body": "订单 O3029bf0fa2554b 实付 ¥50.00，商家正在备货，可在订单详情查看取货凭证。",
+    "kind": "order",
+    "link": "#/orders/O3029bf0fa2554b",
+    "ref_type": "order",
+    "ref_id": "O3029bf0fa2554b",
+    "created_at": "2026-12-23T03:03:07Z",
+    "read": false
+   },
+   {
+    "notification_id": "N6ceb3247d24a44",
+    "title": "支付成功",
+    "body": "订单 O8bc0da2c85b748 实付 ¥25.00，商家正在备货，可在订单详情查看取货凭证。",
+    "kind": "order",
+    "link": "#/orders/O8bc0da2c85b748",
+    "ref_type": "order",
+    "ref_id": "O8bc0da2c85b748",
+    "created_at": "2026-12-23T03:03:07Z",
+    "read": false
+   },
+   {
+    "notification_id": "N6acade1e436e49",
+    "title": "平台复核结果：维持拒绝",
+    "body": "您对订单 O5eac50a3efd645 的售后异议经复核：维持商家拒绝，原拒绝意见“商品完好，无质量问题”保留。复核理由：商家拒绝理由成立。本售后单已终结。",
+    "kind": "dispute",
+    "link": "#/after-sales/ASbde160782b2c4c",
+    "ref_type": "after_sale",
+    "ref_id": "ASbde160782b2c4c",
+    "created_at": "2026-12-23T03:03:07Z",
+    "read": false
+   },
+   {
+    "notification_id": "N4a6dcb9c67d041",
+    "title": "支付成功",
+    "body": "订单 Oae7024f22d404a 实付 ¥11.11，商家正在备货，可在订单详情查看取货凭证。",
+    "kind": "order",
+    "link": "#/orders/Oae7024f22d404a",
+    "ref_type": "order",
+    "ref_id": "Oae7024f22d404a",
+    "created_at": "2026-12-23T03:03:07Z",
+    "read": false
+   },
+   {
+    "notification_id": "N150b64fcac9449",
+    "title": "支付成功",
+    "body": "订单 Ofbfae2021b2149 实付 ¥50.00，商家正在备货，可在订单详情查看取货凭证。",
+    "kind": "order",
+    "link": "#/orders/Ofbfae2021b2149",
+    "ref_type": "order",
+    "ref_id": "Ofbfae2021b2149",
+    "created_at": "2026-12-23T03:03:07Z",
+    "read": false
+   },
+   {
+    "notification_id": "Ncfcfa2e061764c",
+    "title": "支付成功",
+    "body": "订单 O40c1f5b388a841 实付 ¥30.00，商家正在备货，可在订单详情查看取货凭证。",
+    "kind": "order",
+    "link": "#/orders/O40c1f5b388a841",
+    "ref_type": "order",
+    "ref_id": "O40c1f5b388a841",
+    "created_at": "2026-12-23T03:03:06Z",
+    "read": false
+   },
+   {
+    "notification_id": "Nb5b7ed2c02854f",
+    "title": "退货申请被拒绝",
+    "body": "商家拒绝了「AT09争议商品11030370」的退货申请，原因：已拆封，影响二次销售。如不认可，可申请平台复核。",
+    "kind": "after_sale",
+    "link": "#/after-sales/AS0ece0874d51a44",
+    "ref_type": "after_sale",
+    "ref_id": "AS0ece0874d51a44",
+    "created_at": "2026-12-23T03:03:06Z",
+    "read": false
+   },
+   {
+    "notification_id": "Na21410c8f59147",
+    "title": "退货申请已提交",
+    "body": "「AT09争议商品11030370（批次=11030370）」的退货申请已提交，等待商家审核。预计可退 ¥30.00（按原实付）。",
+    "kind": "after_sale",
+    "link": "#/after-sales/AS0ece0874d51a44",
+    "ref_type": "after_sale",
+    "ref_id": "AS0ece0874d51a44",
+    "created_at": "2026-12-23T03:03:06Z",
+    "read": false
+   },
+   {
+    "notification_id": "N5a84102f36cf46",
+    "title": "退货申请被拒绝",
+    "body": "商家拒绝了「AT09争议商品B11030370」的退货申请，原因：商品完好，无质量问题。如不认可，可申请平台复核。",
+    "kind": "after_sale",
+    "link": "#/after-sales/ASbde160782b2c4c",
+    "ref_type": "after_sale",
+    "ref_id": "ASbde160782b2c4c",
+    "created_at": "2026-12-23T03:03:06Z",
+    "read": false
+   },
+   {
+    "notification_id": "N4d11191e983840",
+    "title": "退货申请已提交",
+    "body": "「AT09争议商品B11030370（批次=11030370）」的退货申请已提交，等待商家审核。预计可退 ¥28.00（按原实付）。",
+    "kind": "after_sale",
+    "link": "#/after-sales/ASbde160782b2c4c",
+    "ref_type": "after_sale",
+    "ref_id": "ASbde160782b2c4c",
+    "created_at": "2026-12-23T03:03:06Z",
+    "read": false
+   },
+   {
+    "notification_id": "N4b492612894b44",
+    "title": "退货申请已通过",
+    "body": "商家已同意「AT07完好退货11030370」的退货申请，请按约定方式退回商品。商家确认收到退货后按原实付 ¥20.00 退款。",
+    "kind": "after_sale",
+    "link": "#/after-sales/ASc390294910c74b",
+    "ref_type": "after_sale",
+    "ref_id": "ASc390294910c74b",
+    "created_at": "2026-12-23T03:03:06Z",
+    "read": false
+   },
+   {
+    "notification_id": "N4a9a31b98d7542",
+    "title": "退货退款已完成",
+    "body": "订单 O57b3d7c5a6da4b 的「AT07完好退货11030370（批次=11030370）」退货已完成，按原实付退款 ¥20.00。主单实收 ¥20.00，已退 ¥20.00，净额 ¥0.00。",
+    "kind": "refund",
+    "link": "#/orders/O57b3d7c5a6da4b",
+    "ref_type": "order",
+    "ref_id": "O57b3d7c5a6da4b",
+    "created_at": "2026-12-23T03:03:06Z",
+    "read": false
+   },
+   {
+    "notification_id": "N260377acfa3e4f",
+    "title": "退货退款已完成",
+    "body": "订单 Oe1b81bb62a1946 的「AT07台灯11030370（颜色=米白｜批次=11030370）」退货已完成，按原实付退款 ¥54.00。主单实收 ¥54.00，已退 ¥54.00，净额 ¥0.00。",
+    "kind": "refund",
+    "link": "#/orders/Oe1b81bb62a1946",
+    "ref_type": "order",
+    "ref_id": "Oe1b81bb62a1946",
+    "created_at": "2026-12-23T03:03:06Z",
+    "read": false
+   },
+   {
+    "notification_id": "N251fd1c3c7a046",
+    "title": "支付成功",
+    "body": "订单 O57b3d7c5a6da4b 实付 ¥20.00，商家正在备货，可在订单详情查看取货凭证。",
+    "kind": "order",
+    "link": "#/orders/O57b3d7c5a6da4b",
+    "ref_type": "order",
+    "ref_id": "O57b3d7c5a6da4b",
+    "created_at": "2026-12-23T03:03:06Z",
+    "read": false
+   },
+   {
+    "notification_id": "N170c6f1bd81940",
+    "title": "平台复核结果：改判同意退货",
+    "body": "您对订单 O40c1f5b388a841 的售后异议已复核：改判同意退货，沿用原申请与退款金额 ¥30.00，请退回商品，待商家确认收货后退款。复核理由：凭证显示瑕疵明显，支持退货",
+    "kind": "dispute",
+    "link": "#/after-sales/AS0ece0874d51a44",
+    "ref_type": "after_sale",
+    "ref_id": "AS0ece0874d51a44",
+    "created_at": "2026-12-23T03:03:06Z",
+    "read": false
+   },
+   {
+    "notification_id": "N16a57095f5d44b",
+    "title": "订单已交付",
+    "body": "店铺「知行书店」已交付订单 O5eac50a3efd645 中的 1 件商品，可在订单详情查看交付记录。",
+    "kind": "order",
+    "link": "#/orders/O5eac50a3efd645",
+    "ref_type": "order",
+    "ref_id": "O5eac50a3efd645",
+    "created_at": "2026-12-23T03:03:06Z",
+    "read": false
+   },
+   {
+    "notification_id": "N13b43d78b98a4a",
+    "title": "支付成功",
+    "body": "订单 O5eac50a3efd645 实付 ¥28.00，商家正在备货，可在订单详情查看取货凭证。",
+    "kind": "order",
+    "link": "#/orders/O5eac50a3efd645",
+    "ref_type": "order",
+    "ref_id": "O5eac50a3efd645",
+    "created_at": "2026-12-23T03:03:06Z",
+    "read": false
+   },
+   {
+    "notification_id": "N0e6262bb055444",
+    "title": "订单已交付",
+    "body": "店铺「知行书店」已交付订单 O40c1f5b388a841 中的 1 件商品，可在订单详情查看交付记录。",
+    "kind": "order",
+    "link": "#/orders/O40c1f5b388a841",
+    "ref_type": "order",
+    "ref_id": "O40c1f5b388a841",
+    "created_at": "2026-12-23T03:03:06Z",
+    "read": false
+   },
+   {
+    "notification_id": "N066ab0cb6bf847",
+    "title": "订单已交付",
+    "body": "店铺「知行书店」已交付订单 O57b3d7c5a6da4b 中的 1 件商品，可在订单详情查看交付记录。",
+    "kind": "order",
+    "link": "#/orders/O57b3d7c5a6da4b",
+    "ref_type": "order",
+    "ref_id": "O57b3d7c5a6da4b",
+    "created_at": "2026-12-23T03:03:06Z",
+    "read": false
+   },
+   {
+    "notification_id": "N06003f256a2548",
+    "title": "退货申请已提交",
+    "body": "「AT07完好退货11030370（批次=11030370）」的退货申请已提交，等待商家审核。预计可退 ¥20.00（按原实付）。",
+    "kind": "after_sale",
+    "link": "#/after-sales/ASc390294910c74b",
+    "ref_type": "after_sale",
+    "ref_id": "ASc390294910c74b",
+    "created_at": "2026-12-23T03:03:06Z",
+    "read": false
+   },
+   {
+    "notification_id": "N00860ed5d17544",
+    "title": "商家已收到退货",
+    "body": "商家已收到「AT07完好退货11030370」的退货，验收结论：完好，可再售。退款金额 ¥20.00 将由商家确认后退回。",
+    "kind": "after_sale",
+    "link": "#/after-sales/ASc390294910c74b",
+    "ref_type": "after_sale",
+    "ref_id": "ASc390294910c74b",
+    "created_at": "2026-12-23T03:03:06Z",
+    "read": false
+   },
+   {
+    "notification_id": "Ne8bbf4b4391b47",
+    "title": "退货申请已提交",
+    "body": "「AT06二组乙店耳机11030370（批次=11030370）」的退货申请已提交，等待商家审核。预计可退 ¥36.00（按原实付）。",
+    "kind": "after_sale",
+    "link": "#/after-sales/AS74b772c41d004d",
+    "ref_type": "after_sale",
+    "ref_id": "AS74b772c41d004d",
+    "created_at": "2026-12-23T03:03:05Z",
+    "read": false
+   },
+   {
+    "notification_id": "Ne64cfa71893c43",
+    "title": "支付成功",
+    "body": "订单 O35e530db8b7248 实付 ¥90.00，商家正在备货，可在订单详情查看取货凭证。",
+    "kind": "order",
+    "link": "#/orders/O35e530db8b7248",
+    "ref_type": "order",
+    "ref_id": "O35e530db8b7248",
+    "created_at": "2026-12-23T03:03:05Z",
+    "read": false
+   },
+   {
+    "notification_id": "Ndd5b7547032b4b",
+    "title": "订单已交付",
+    "body": "店铺「知行书店」已交付订单 O35e530db8b7248 中的 1 件商品，可在订单详情查看交付记录。",
+    "kind": "order",
+    "link": "#/orders/O35e530db8b7248",
+    "ref_type": "order",
+    "ref_id": "O35e530db8b7248",
+    "created_at": "2026-12-23T03:03:05Z",
+    "read": false
+   },
+   {
+    "notification_id": "Nda29cc39edfa4a",
+    "title": "退款处理中（模拟退款失败）",
+    "body": "订单 Oe1b81bb62a1946 的退货退款 ¥54.00 暂未到账，商家将重试退款；期间主单净额暂不冲减。",
+    "kind": "warn",
+    "link": "#/orders/Oe1b81bb62a1946",
+    "ref_type": "order",
+    "ref_id": "Oe1b81bb62a1946",
+    "created_at": "2026-12-23T03:03:05Z",
+    "read": false
+   },
+   {
+    "notification_id": "Nd11ea4df9b9147",
+    "title": "支付成功",
+    "body": "订单 Oe1b81bb62a1946 实付 ¥54.00，商家正在备货，可在订单详情查看取货凭证。",
+    "kind": "order",
+    "link": "#/orders/Oe1b81bb62a1946",
+    "ref_type": "order",
+    "ref_id": "Oe1b81bb62a1946",
+    "created_at": "2026-12-23T03:03:05Z",
+    "read": false
+   },
+   {
+    "notification_id": "Ncadeba904a7c4a",
+    "title": "支付成功",
+    "body": "订单 Oc769703edf1645 实付 ¥15.00，商家正在备货，可在订单详情查看取货凭证。",
+    "kind": "order",
+    "link": "#/orders/Oc769703edf1645",
+    "ref_type": "order",
+    "ref_id": "Oc769703edf1645",
+    "created_at": "2026-12-23T03:03:05Z",
+    "read": false
+   },
+   {
+    "notification_id": "N9c5fc1c1ea0448",
+    "title": "商家缺货撤销与退款",
+    "body": "店铺「拾光数码」因「耳机批次缺货」取消了订单 O35e530db8b7248 中的「AT06乙店耳机11030370（批次=11030370）」，按原实付退款 ¥36.00。主单实收 ¥90.00，已退 ¥36.00，净额 ¥54.00。",
+    "kind": "refund",
+    "link": "#/orders/O35e530db8b7248",
+    "ref_type": "order",
+    "ref_id": "O35e530db8b7248",
+    "created_at": "2026-12-23T03:03:05Z",
+    "read": false
+   },
+   {
+    "notification_id": "N93e6f70b6a5a49",
+    "title": "订单已交付",
+    "body": "店铺「知行书店」已交付订单 Oe1b81bb62a1946 中的 1 件商品，可在订单详情查看交付记录。",
+    "kind": "order",
+    "link": "#/orders/Oe1b81bb62a1946",
+    "ref_type": "order",
+    "ref_id": "Oe1b81bb62a1946",
+    "created_at": "2026-12-23T03:03:05Z",
+    "read": false
+   },
+   {
+    "notification_id": "N87cc982594ab40",
+    "title": "支付成功",
+    "body": "订单 Oe0088e159a1049 实付 ¥25.00，商家正在备货，可在订单详情查看取货凭证。",
+    "kind": "order",
+    "link": "#/orders/Oe0088e159a1049",
+    "ref_type": "order",
+    "ref_id": "Oe0088e159a1049",
+    "created_at": "2026-12-23T03:03:05Z",
+    "read": false
+   },
+   {
+    "notification_id": "N848e3f3f3ab74e",
+    "title": "退货申请已提交",
+    "body": "「AT07台灯11030370（颜色=米白｜批次=11030370）」的退货申请已提交，等待商家审核。预计可退 ¥54.00（按原实付）。",
+    "kind": "after_sale",
+    "link": "#/after-sales/AS921b9006016f49",
+    "ref_type": "after_sale",
+    "ref_id": "AS921b9006016f49",
+    "created_at": "2026-12-23T03:03:05Z",
+    "read": false
+   },
+   {
+    "notification_id": "N72351401a7d946",
+    "title": "订单已交付",
+    "body": "店铺「知行书店」已交付订单 Oe0088e159a1049 中的 1 件商品，可在订单详情查看交付记录。",
+    "kind": "order",
+    "link": "#/orders/Oe0088e159a1049",
+    "ref_type": "order",
+    "ref_id": "Oe0088e159a1049",
+    "created_at": "2026-12-23T03:03:05Z",
+    "read": false
+   },
+   {
+    "notification_id": "N4738db9d1dd148",
+    "title": "商家已收到退货",
+    "body": "商家已收到「AT07台灯11030370」的退货，验收结论：破损，不可再售（不增加可售库存）。退款金额 ¥54.00 将由商家确认后退回。",
+    "kind": "after_sale",
+    "link": "#/after-sales/AS921b9006016f49",
+    "ref_type": "after_sale",
+    "ref_id": "AS921b9006016f49",
+    "created_at": "2026-12-23T03:03:05Z",
+    "read": false
+   },
+   {
+    "notification_id": "N44f88b2693e84e",
+    "title": "商家缺货撤销与退款",
+    "body": "店铺「知行书店」因「备货发现缺货」取消了订单 Oe0088e159a1049 中的「AT05取消行测试A11030370（批次=11030370）」，按原实付退款 ¥12.00。主单实收 ¥25.00，已退 ¥12.00，净额 ¥13.00。",
+    "kind": "refund",
+    "link": "#/orders/Oe0088e159a1049",
+    "ref_type": "order",
+    "ref_id": "Oe0088e159a1049",
+    "created_at": "2026-12-23T03:03:05Z",
+    "read": false
+   },
+   {
+    "notification_id": "N3ca5cbf9009f4c",
+    "title": "订单已交付",
+    "body": "店铺「知行书店」已交付订单 O792833267e6643 中的 2 件商品，可在订单详情查看交付记录。",
+    "kind": "order",
+    "link": "#/orders/O792833267e6643",
+    "ref_type": "order",
+    "ref_id": "O792833267e6643",
+    "created_at": "2026-12-23T03:03:05Z",
+    "read": false
+   },
+   {
+    "notification_id": "N2eac7fec121f48",
+    "title": "订单已交付",
+    "body": "店铺「拾光数码」已交付订单 Oc53b132ae4fc4a 中的 1 件商品，可在订单详情查看交付记录。",
+    "kind": "order",
+    "link": "#/orders/Oc53b132ae4fc4a",
+    "ref_type": "order",
+    "ref_id": "Oc53b132ae4fc4a",
+    "created_at": "2026-12-23T03:03:05Z",
+    "read": false
+   },
+   {
+    "notification_id": "N1a1047dfee4345",
+    "title": "支付成功",
+    "body": "订单 O792833267e6643 实付 ¥30.00，商家正在备货，可在订单详情查看取货凭证。",
+    "kind": "order",
+    "link": "#/orders/O792833267e6643",
+    "ref_type": "order",
+    "ref_id": "O792833267e6643",
+    "created_at": "2026-12-23T03:03:05Z",
+    "read": false
+   },
+   {
+    "notification_id": "N03ecdfc7ca7645",
+    "title": "支付成功",
+    "body": "订单 Oc53b132ae4fc4a 实付 ¥90.00，商家正在备货，可在订单详情查看取货凭证。",
+    "kind": "order",
+    "link": "#/orders/Oc53b132ae4fc4a",
+    "ref_type": "order",
+    "ref_id": "Oc53b132ae4fc4a",
+    "created_at": "2026-12-23T03:03:05Z",
+    "read": false
+   },
+   {
+    "notification_id": "N012e0f2128ea4c",
+    "title": "退货申请已通过",
+    "body": "商家已同意「AT07台灯11030370」的退货申请，请按约定方式退回商品。商家确认收到退货后按原实付 ¥54.00 退款。",
+    "kind": "after_sale",
+    "link": "#/after-sales/AS921b9006016f49",
+    "ref_type": "after_sale",
+    "ref_id": "AS921b9006016f49",
+    "created_at": "2026-12-23T03:03:05Z",
+    "read": false
+   },
+   {
+    "notification_id": "Nf278de6939a54a",
+    "title": "支付成功",
+    "body": "订单 O46d22fb903da44 实付 ¥12.00，商家正在备货，可在订单详情查看取货凭证。",
+    "kind": "order",
+    "link": "#/orders/O46d22fb903da44",
+    "ref_type": "order",
+    "ref_id": "O46d22fb903da44",
+    "created_at": "2026-12-23T03:03:04Z",
+    "read": false
+   },
+   {
+    "notification_id": "Ne6487b1ba64f4c",
+    "title": "支付成功",
+    "body": "订单 O3b8e316f431e47 实付 ¥30.00，商家正在备货，可在订单详情查看取货凭证。",
+    "kind": "order",
+    "link": "#/orders/O3b8e316f431e47",
+    "ref_type": "order",
+    "ref_id": "O3b8e316f431e47",
+    "created_at": "2026-12-23T03:03:04Z",
+    "read": false
+   },
+   {
+    "notification_id": "Nddb784818c5849",
+    "title": "支付成功",
+    "body": "订单 Oba486299fbfc48 实付 ¥90.00，商家正在备货，可在订单详情查看取货凭证。",
+    "kind": "order",
+    "link": "#/orders/Oba486299fbfc48",
+    "ref_type": "order",
+    "ref_id": "Oba486299fbfc48",
+    "created_at": "2026-12-23T03:03:04Z",
+    "read": false
+   },
+   {
+    "notification_id": "Nca109367f9874a",
+    "title": "支付成功",
+    "body": "订单 O2faf3b5d34b543 实付 ¥30.00，商家正在备货，可在订单详情查看取货凭证。",
+    "kind": "order",
+    "link": "#/orders/O2faf3b5d34b543",
+    "ref_type": "order",
+    "ref_id": "O2faf3b5d34b543",
+    "created_at": "2026-12-23T03:03:04Z",
+    "read": false
+   }
+  ],
+  "unread": 54
+ },
+ "after_sales": {
+  "items": [
+   {
+    "after_sale_id": "ASc390294910c74b",
+    "order_id": "O57b3d7c5a6da4b",
+    "line_id": "L29261b1f844f4f",
+    "sub_id": "SO8a343836359d47",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "buyer_id": "U-DEMO-01",
+    "buyer_name": "林小满",
+    "reason": "规格拍错",
+    "evidence_ids": [],
+    "status": "refunded",
+    "status_label": "已退款",
+    "apply_amount": 2000,
+    "refund_amount": 2000,
+    "conclusion": "退货退款完成，按原实付金额退回",
+    "reject_reason": null,
+    "inspection": "good",
+    "inspection_note": null,
+    "applied_at": "2026-12-23T03:03:06Z",
+    "reviewed_at": "2026-12-23T03:03:06Z",
+    "reviewed_by_name": "周明",
+    "approved_at": "2026-12-23T03:03:06Z",
+    "received_at": "2026-12-23T03:03:06Z",
+    "received_by_name": "周明",
+    "refunded_at": "2026-12-23T03:03:06Z",
+    "refund_id": "R4a38704e30ad4b",
+    "appeal": null,
+    "review": null,
+    "history": [
+     {
+      "status": "pending_review",
+      "status_label": "待审",
+      "at": "2026-12-23T03:03:06Z",
+      "by_name": "林小满",
+      "role": "buyer",
+      "note": "买家提交退货申请"
+     },
+     {
+      "status": "approved",
+      "status_label": "待退货",
+      "at": "2026-12-23T03:03:06Z",
+      "by_name": "周明",
+      "role": "merchant",
+      "note": "商家审核同意退货，待买家退回商品"
+     },
+     {
+      "status": "received",
+      "status_label": "已收到退货",
+      "at": "2026-12-23T03:03:06Z",
+      "by_name": "周明",
+      "role": "merchant",
+      "note": "确认收到退货，验收完好，已回补可售库存"
+     },
+     {
+      "status": "refunded",
+      "status_label": "已退款",
+      "at": "2026-12-23T03:03:06Z",
+      "by_name": "周明",
+      "role": "merchant",
+      "note": "退款 ¥20.00 已退回（原实付）"
+     }
+    ],
+    "line_snapshot": {
+     "line_id": "L29261b1f844f4f",
+     "order_id": "O57b3d7c5a6da4b",
+     "sub_id": "SO8a343836359d47",
+     "store_id": "S001",
+     "store_name": "知行书店",
+     "sku_id": "K56b18b0f2d6a4d",
+     "name": "AT07完好退货11030370",
+     "attrs_text": "批次=11030370",
+     "qty": 1,
+     "unit_price": 2000,
+     "original_amount": 2000,
+     "discount_share": 0,
+     "paid_amount": 2000,
+     "pay_time": "2026-12-23T03:03:06Z",
+     "delivered_at": "2026-12-23T03:03:06Z",
+     "delivered_by_name": "周明"
+    },
+    "created_at": "2026-12-23T03:03:06Z"
+   }
+  ],
+  "total": 5,
+  "page": 1,
+  "size": 1,
+  "pages": 5,
+  "counts": {
+   "all": 5,
+   "pending_review": 1,
+   "approved": 1,
+   "received": 0,
+   "rejected": 0,
+   "reviewing": 0,
+   "refunded": 2,
+   "rejected_final": 1
+  }
+ },
+ "me_merchant": {
+  "actor": {
+   "user_id": "U-DEMO-04",
+   "username": "shopA",
+   "name": "周明",
+   "role": "merchant",
+   "role_label": "商家",
+   "roles": [
+    "merchant"
+   ],
+   "store_id": "S001",
+   "store_name": "知行书店",
+   "campus": "东校区"
+  },
+  "user": {
+   "user_id": "U-DEMO-04",
+   "username": "shopA",
+   "name": "周明",
+   "email": "shopa@campusmart.test",
+   "campus": "东校区",
+   "roles": [
+    "merchant"
+   ],
+   "store_ids": [
+    "S001"
+   ],
+   "created_at": "2026-08-25T03:02:55Z"
+  },
+  "available_roles": [
+   {
+    "role": "merchant",
+    "label": "商家",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "campus": "东校区"
+   }
+  ]
+ },
+ "m_dashboard": {
+  "store": {
+   "store_id": "S001",
+   "name": "知行书店",
+   "campus": "东校区",
+   "status": "open",
+   "status_label": "营业中",
+   "pickup_point": "东校区图书馆一层大厅服务台"
+  },
+  "stats": {
+   "pending_suborders": 16,
+   "pending_lines": 17,
+   "skus_total": 37,
+   "skus_on_sale": 35,
+   "pending_after_sales": 1,
+   "failed_refunds": 0,
+   "today_suborders": 21,
+   "today_pending": 14
+  },
+  "low_stock": [
+   {
+    "sku_id": "K82d47383a51c4b",
+    "name": "AT02盒装草莓11030370",
+    "attrs_text": "批次=11030370",
+    "stock": 0,
+    "price": 1200
+   },
+   {
+    "sku_id": "K34acf264a2ef4c",
+    "name": "AT04限量帆布包11030370",
+    "attrs_text": "批次=11030370",
+    "stock": 0,
+    "price": 1500
+   },
+   {
+    "sku_id": "K00ba635d9eb741",
+    "name": "AT05甲店笔记本A11030370",
+    "attrs_text": "批次=11030370",
+    "stock": 2,
+    "price": 1000
+   },
+   {
+    "sku_id": "K8cf98eeb65fb47",
+    "name": "AT05甲店笔记本B11030370",
+    "attrs_text": "批次=11030370",
+    "stock": 2,
+    "price": 1000
+   },
+   {
+    "sku_id": "Ke59de9ea263241",
+    "name": "AT05取消行测试B11030370",
+    "attrs_text": "批次=11030370",
+    "stock": 2,
+    "price": 1300
+   }
+  ],
+  "recent_pending": [
+   {
+    "_id": "SOe08164ec430043",
+    "sub_id": "SOe08164ec430043",
+    "order_id": "Ofbfae2021b2149",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "buyer_id": "U-DEMO-01",
+    "buyer_name": "林小满",
+    "campus": "东校区",
+    "delivery_mode": "pickup",
+    "delivery_mode_label": "自提",
+    "pickup_point": "东校区图书馆一层大厅服务台",
+    "fulfill_status": "pending_delivery",
+    "fulfill_status_label": "待交付",
+    "paid_amount": 5000,
+    "line_count": 1,
+    "version": 2,
+    "pay_time": "2026-12-23T03:03:07Z",
+    "pay_date": "2026-12-23",
+    "delivered_at": null,
+    "delivered_by_name": null,
+    "created_at": "2026-12-23T03:03:07Z",
+    "lines": [
+     {
+      "line_id": "L948bf5db2f4a46",
+      "order_id": "Ofbfae2021b2149",
+      "sub_id": "SOe08164ec430043",
+      "seq": 1,
+      "store_id": "S001",
+      "store_name": "知行书店",
+      "sku_id": "K23aa7125110347",
+      "name": "AT10保温杯11030370",
+      "name_snapshot": "AT10保温杯11030370",
+      "attrs_text": "批次=11030370",
+      "category": "测试商品",
+      "image_media_id": null,
+      "unit_price": 5000,
+      "qty": 1,
+      "original_amount": 5000,
+      "discount_share": 0,
+      "paid_amount": 5000,
+      "fulfill_status": "pending_delivery",
+      "fulfill_status_label": "待交付",
+      "after_sale_id": null,
+      "after_sale_status": null,
+      "after_sale_status_label": null,
+      "refunded_amount": 0,
+      "refund_status": null,
+      "refund_id": null,
+      "cancel_reason": null,
+      "cancelled_at": null,
+      "cancelled_by_name": null,
+      "delivered_at": null,
+      "delivered_by_name": null,
+      "pay_time": "2026-12-23T03:03:07Z",
+      "created_at": "2026-12-23T03:03:07Z"
+     }
+    ],
+    "refunds": [],
+    "paid_store": 5000,
+    "refunded_store": 0,
+    "net_store": 5000,
+    "pending_line_count": 1,
+    "cancelled_line_count": 0
+   },
+   {
+    "_id": "SOca64a190d6444d",
+    "sub_id": "SOca64a190d6444d",
+    "order_id": "O3029bf0fa2554b",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "buyer_id": "U-DEMO-01",
+    "buyer_name": "林小满",
+    "campus": "东校区",
+    "delivery_mode": "pickup",
+    "delivery_mode_label": "自提",
+    "pickup_point": "东校区图书馆一层大厅服务台",
+    "fulfill_status": "pending_delivery",
+    "fulfill_status_label": "待交付",
+    "paid_amount": 3000,
+    "line_count": 1,
+    "version": 2,
+    "pay_time": "2026-12-23T03:03:07Z",
+    "pay_date": "2026-12-23",
+    "delivered_at": null,
+    "delivered_by_name": null,
+    "created_at": "2026-12-23T03:03:07Z",
+    "lines": [
+     {
+      "line_id": "Ldad3d4388e5240",
+      "order_id": "O3029bf0fa2554b",
+      "sub_id": "SOca64a190d6444d",
+      "seq": 1,
+      "store_id": "S001",
+      "store_name": "知行书店",
+      "sku_id": "Kbf36e22d61f74d",
+      "name": "权限甲店商品11030370",
+      "name_snapshot": "权限甲店商品11030370",
+      "attrs_text": "批次=11030370",
+      "category": "测试商品",
+      "image_media_id": null,
+      "unit_price": 3000,
+      "qty": 1,
+      "original_amount": 3000,
+      "discount_share": 0,
+      "paid_amount": 3000,
+      "fulfill_status": "pending_delivery",
+      "fulfill_status_label": "待交付",
+      "after_sale_id": null,
+      "after_sale_status": null,
+      "after_sale_status_label": null,
+      "refunded_amount": 0,
+      "refund_status": null,
+      "refund_id": null,
+      "cancel_reason": null,
+      "cancelled_at": null,
+      "cancelled_by_name": null,
+      "delivered_at": null,
+      "delivered_by_name": null,
+      "pay_time": "2026-12-23T03:03:07Z",
+      "created_at": "2026-12-23T03:03:07Z"
+     }
+    ],
+    "refunds": [],
+    "paid_store": 3000,
+    "refunded_store": 0,
+    "net_store": 3000,
+    "pending_line_count": 1,
+    "cancelled_line_count": 0
+   },
+   {
+    "_id": "SO976983881d7443",
+    "sub_id": "SO976983881d7443",
+    "order_id": "O9791719ee5d74e",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "buyer_id": "U-DEMO-01",
+    "buyer_name": "林小满",
+    "campus": "东校区",
+    "delivery_mode": "pickup",
+    "delivery_mode_label": "自提",
+    "pickup_point": "东校区图书馆一层大厅服务台",
+    "fulfill_status": "pending_delivery",
+    "fulfill_status_label": "待交付",
+    "paid_amount": 5000,
+    "line_count": 1,
+    "version": 2,
+    "pay_time": "2026-12-23T03:03:07Z",
+    "pay_date": "2026-12-23",
+    "delivered_at": null,
+    "delivered_by_name": null,
+    "created_at": "2026-12-23T03:03:07Z",
+    "lines": [
+     {
+      "line_id": "L7ae1a7ff4a654d",
+      "order_id": "O9791719ee5d74e",
+      "sub_id": "SO976983881d7443",
+      "seq": 1,
+      "store_id": "S001",
+      "store_name": "知行书店",
+      "sku_id": "K23aa7125110347",
+      "name": "AT10保温杯11030370",
+      "name_snapshot": "AT10保温杯11030370",
+      "attrs_text": "批次=11030370",
+      "category": "测试商品",
+      "image_media_id": null,
+      "unit_price": 5000,
+      "qty": 1,
+      "original_amount": 5000,
+      "discount_share": 0,
+      "paid_amount": 5000,
+      "fulfill_status": "pending_delivery",
+      "fulfill_status_label": "待交付",
+      "after_sale_id": null,
+      "after_sale_status": null,
+      "after_sale_status_label": null,
+      "refunded_amount": 0,
+      "refund_status": null,
+      "refund_id": null,
+      "cancel_reason": null,
+      "cancelled_at": null,
+      "cancelled_by_name": null,
+      "delivered_at": null,
+      "delivered_by_name": null,
+      "pay_time": "2026-12-23T03:03:07Z",
+      "created_at": "2026-12-23T03:03:07Z"
+     }
+    ],
+    "refunds": [],
+    "paid_store": 5000,
+    "refunded_store": 0,
+    "net_store": 5000,
+    "pending_line_count": 1,
+    "cancelled_line_count": 0
+   },
+   {
+    "_id": "SO7d062dde171e45",
+    "sub_id": "SO7d062dde171e45",
+    "order_id": "Oae7024f22d404a",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "buyer_id": "U-DEMO-01",
+    "buyer_name": "林小满",
+    "campus": "东校区",
+    "delivery_mode": "pickup",
+    "delivery_mode_label": "自提",
+    "pickup_point": "东校区图书馆一层大厅服务台",
+    "fulfill_status": "pending_delivery",
+    "fulfill_status_label": "待交付",
+    "paid_amount": 1111,
+    "line_count": 1,
+    "version": 2,
+    "pay_time": "2026-12-23T03:03:07Z",
+    "pay_date": "2026-12-23",
+    "delivered_at": null,
+    "delivered_by_name": null,
+    "created_at": "2026-12-23T03:03:07Z",
+    "lines": [
+     {
+      "line_id": "Ld0c9cb32466b45",
+      "order_id": "Oae7024f22d404a",
+      "sub_id": "SO7d062dde171e45",
+      "seq": 1,
+      "store_id": "S001",
+      "store_name": "知行书店",
+      "sku_id": "Kaec15ea5805b48",
+      "name": "缓存测试商品11030370",
+      "name_snapshot": "缓存测试商品11030370",
+      "attrs_text": "批次=11030370",
+      "category": "测试商品",
+      "image_media_id": null,
+      "unit_price": 1111,
+      "qty": 1,
+      "original_amount": 1111,
+      "discount_share": 0,
+      "paid_amount": 1111,
+      "fulfill_status": "pending_delivery",
+      "fulfill_status_label": "待交付",
+      "after_sale_id": null,
+      "after_sale_status": null,
+      "after_sale_status_label": null,
+      "refunded_amount": 0,
+      "refund_status": null,
+      "refund_id": null,
+      "cancel_reason": null,
+      "cancelled_at": null,
+      "cancelled_by_name": null,
+      "delivered_at": null,
+      "delivered_by_name": null,
+      "pay_time": "2026-12-23T03:03:07Z",
+      "created_at": "2026-12-23T03:03:07Z"
+     }
+    ],
+    "refunds": [],
+    "paid_store": 1111,
+    "refunded_store": 0,
+    "net_store": 1111,
+    "pending_line_count": 1,
+    "cancelled_line_count": 0
+   },
+   {
+    "_id": "SO7c4eed971b2e4c",
+    "sub_id": "SO7c4eed971b2e4c",
+    "order_id": "Oc53b132ae4fc4a",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "buyer_id": "U-DEMO-01",
+    "buyer_name": "林小满",
+    "campus": "东校区",
+    "delivery_mode": "pickup",
+    "delivery_mode_label": "自提",
+    "pickup_point": "东校区图书馆一层大厅服务台",
+    "fulfill_status": "pending_delivery",
+    "fulfill_status_label": "待交付",
+    "paid_amount": 5400,
+    "line_count": 1,
+    "version": 2,
+    "pay_time": "2026-12-23T03:03:05Z",
+    "pay_date": "2026-12-23",
+    "delivered_at": null,
+    "delivered_by_name": null,
+    "created_at": "2026-12-23T03:03:05Z",
+    "lines": [
+     {
+      "line_id": "L1b97d7444d144c",
+      "order_id": "Oc53b132ae4fc4a",
+      "sub_id": "SO7c4eed971b2e4c",
+      "seq": 1,
+      "store_id": "S001",
+      "store_name": "知行书店",
+      "sku_id": "K5fb1f13873db4f",
+      "name": "AT06二组甲店教材11030370",
+      "name_snapshot": "AT06二组甲店教材11030370",
+      "attrs_text": "批次=11030370",
+      "category": "测试商品",
+      "image_media_id": null,
+      "unit_price": 6000,
+      "qty": 1,
+      "original_amount": 6000,
+      "discount_share": 600,
+      "paid_amount": 5400,
+      "fulfill_status": "pending_delivery",
+      "fulfill_status_label": "待交付",
+      "after_sale_id": null,
+      "after_sale_status": null,
+      "after_sale_status_label": null,
+      "refunded_amount": 0,
+      "refund_status": null,
+      "refund_id": null,
+      "cancel_reason": null,
+      "cancelled_at": null,
+      "cancelled_by_name": null,
+      "delivered_at": null,
+      "delivered_by_name": null,
+      "pay_time": "2026-12-23T03:03:05Z",
+      "created_at": "2026-12-23T03:03:05Z"
+     }
+    ],
+    "refunds": [],
+    "paid_store": 5400,
+    "refunded_store": 0,
+    "net_store": 5400,
+    "pending_line_count": 1,
+    "cancelled_line_count": 0
+   }
+  ],
+  "today": "2026-12-23"
+ },
+ "m_skus": {
+  "items": [
+   {
+    "sku_id": "K06eb5a8b1f3443",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "store_status": "open",
+    "store_campus": "东校区",
+    "pickup_point": "东校区图书馆一层大厅服务台",
+    "name": "S6二组甲店教材11030370",
+    "category": "测试商品",
+    "attrs": {
+     "批次": "11030370"
+    },
+    "attrs_text": "批次=11030370",
+    "price": 6000,
+    "stock": 2,
+    "status": "on_sale",
+    "status_label": "在售",
+    "media_ids": [],
+    "cover_media_id": null,
+    "sold_count": 1,
+    "version": 1,
+    "created_at": "2026-12-25T01:00:00Z",
+    "updated_at": "2026-12-25T01:00:00Z",
+    "updated_by": "周明",
+    "has_pending_stocktake": false
+   },
+   {
+    "sku_id": "K15085fceaf3149",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "store_status": "open",
+    "store_campus": "东校区",
+    "pickup_point": "东校区图书馆一层大厅服务台",
+    "name": "S6甲店教材11030370",
+    "category": "测试商品",
+    "attrs": {
+     "批次": "11030370"
+    },
+    "attrs_text": "批次=11030370",
+    "price": 6000,
+    "stock": 2,
+    "status": "on_sale",
+    "status_label": "在售",
+    "media_ids": [],
+    "cover_media_id": null,
+    "sold_count": 1,
+    "version": 1,
+    "created_at": "2026-12-24T02:00:00Z",
+    "updated_at": "2026-12-24T02:00:00Z",
+    "updated_by": "周明",
+    "has_pending_stocktake": false
+   }
+  ],
+  "total": 37,
+  "page": 1,
+  "size": 2,
+  "pages": 19,
+  "counts": {
+   "all": 37,
+   "on_sale": 35,
+   "off_shelf": 1,
+   "draft": 1
+  }
+ },
+ "m_orders": {
+  "items": [
+   {
+    "_id": "SO350fc075cf2147",
+    "sub_id": "SO350fc075cf2147",
+    "order_id": "O8e40793bbeda49",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "buyer_id": "U-DEMO-01",
+    "buyer_name": "林小满",
+    "campus": "东校区",
+    "delivery_mode": "pickup",
+    "delivery_mode_label": "自提",
+    "pickup_point": "东校区图书馆一层大厅服务台",
+    "fulfill_status": "delivered",
+    "fulfill_status_label": "已交付",
+    "paid_amount": 5400,
+    "line_count": 1,
+    "version": 3,
+    "pay_time": "2026-12-25T01:00:00Z",
+    "pay_date": "2026-12-25",
+    "delivered_at": "2026-12-25T01:00:00Z",
+    "delivered_by_name": "周明",
+    "created_at": "2026-12-25T01:00:00Z",
+    "lines": [
+     {
+      "line_id": "Lf48c202857ed43",
+      "order_id": "O8e40793bbeda49",
+      "sub_id": "SO350fc075cf2147",
+      "seq": 1,
+      "store_id": "S001",
+      "store_name": "知行书店",
+      "sku_id": "K06eb5a8b1f3443",
+      "name": "S6二组甲店教材11030370",
+      "name_snapshot": "S6二组甲店教材11030370",
+      "attrs_text": "批次=11030370",
+      "category": "测试商品",
+      "image_media_id": null,
+      "unit_price": 6000,
+      "qty": 1,
+      "original_amount": 6000,
+      "discount_share": 600,
+      "paid_amount": 5400,
+      "fulfill_status": "delivered",
+      "fulfill_status_label": "已交付",
+      "after_sale_id": null,
+      "after_sale_status": null,
+      "after_sale_status_label": null,
+      "refunded_amount": 0,
+      "refund_status": null,
+      "refund_id": null,
+      "cancel_reason": null,
+      "cancelled_at": null,
+      "cancelled_by_name": null,
+      "delivered_at": "2026-12-25T01:00:00Z",
+      "delivered_by_name": "周明",
+      "pay_time": "2026-12-25T01:00:00Z",
+      "created_at": "2026-12-25T01:00:00Z"
+     }
+    ],
+    "refunds": [],
+    "paid_store": 5400,
+    "refunded_store": 0,
+    "net_store": 5400,
+    "pending_line_count": 0,
+    "cancelled_line_count": 0
+   },
+   {
+    "_id": "SO9830db61c5894a",
+    "sub_id": "SO9830db61c5894a",
+    "order_id": "O5c20a99041d44c",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "buyer_id": "U-DEMO-01",
+    "buyer_name": "林小满",
+    "campus": "东校区",
+    "delivery_mode": "pickup",
+    "delivery_mode_label": "自提",
+    "pickup_point": "东校区图书馆一层大厅服务台",
+    "fulfill_status": "delivered",
+    "fulfill_status_label": "已交付",
+    "paid_amount": 5400,
+    "line_count": 1,
+    "version": 3,
+    "pay_time": "2026-12-24T02:00:00Z",
+    "pay_date": "2026-12-24",
+    "delivered_at": "2026-12-24T02:00:00Z",
+    "delivered_by_name": "周明",
+    "created_at": "2026-12-24T02:00:00Z",
+    "lines": [
+     {
+      "line_id": "L5b3c557c74854f",
+      "order_id": "O5c20a99041d44c",
+      "sub_id": "SO9830db61c5894a",
+      "seq": 1,
+      "store_id": "S001",
+      "store_name": "知行书店",
+      "sku_id": "K15085fceaf3149",
+      "name": "S6甲店教材11030370",
+      "name_snapshot": "S6甲店教材11030370",
+      "attrs_text": "批次=11030370",
+      "category": "测试商品",
+      "image_media_id": null,
+      "unit_price": 6000,
+      "qty": 1,
+      "original_amount": 6000,
+      "discount_share": 600,
+      "paid_amount": 5400,
+      "fulfill_status": "delivered",
+      "fulfill_status_label": "已交付",
+      "after_sale_id": null,
+      "after_sale_status": null,
+      "after_sale_status_label": null,
+      "refunded_amount": 0,
+      "refund_status": null,
+      "refund_id": null,
+      "cancel_reason": null,
+      "cancelled_at": null,
+      "cancelled_by_name": null,
+      "delivered_at": "2026-12-24T02:00:00Z",
+      "delivered_by_name": "周明",
+      "pay_time": "2026-12-24T02:00:00Z",
+      "created_at": "2026-12-24T02:00:00Z"
+     }
+    ],
+    "refunds": [],
+    "paid_store": 5400,
+    "refunded_store": 0,
+    "net_store": 5400,
+    "pending_line_count": 0,
+    "cancelled_line_count": 0
+   }
+  ],
+  "total": 203,
+  "page": 1,
+  "size": 2,
+  "pages": 102
+ },
+ "m_sub": {
+  "sub_id": "SO350fc075cf2147",
+  "order_id": "O8e40793bbeda49",
+  "store_id": "S001",
+  "store_name": "知行书店",
+  "buyer_name": "林小满",
+  "delivery_mode": "pickup",
+  "delivery_mode_label": "自提",
+  "pickup_point": "东校区图书馆一层大厅服务台",
+  "fulfill_status": "delivered",
+  "fulfill_status_label": "已交付",
+  "pickup_code_required": true,
+  "checklist_version": 3,
+  "paid_amount": 5400,
+  "pending_lines": [],
+  "cancelled_lines": [],
+  "delivered_lines": [
+   {
+    "line_id": "Lf48c202857ed43",
+    "seq": 1,
+    "name": "S6二组甲店教材11030370",
+    "attrs_text": "批次=11030370",
+    "sku_id": "K06eb5a8b1f3443",
+    "qty": 1,
+    "unit_price": 6000,
+    "paid_amount": 5400,
+    "fulfill_status": "delivered",
+    "fulfill_status_label": "已交付",
+    "after_sale_status": null,
+    "after_sale_status_label": null,
+    "cancel_reason": null,
+    "cancelled_at": null,
+    "delivered_at": "2026-12-25T01:00:00Z",
+    "delivered_by_name": "周明"
+   }
+  ],
+  "notice": null,
+  "pay_time": "2026-12-25T01:00:00Z",
+  "delivered_at": "2026-12-25T01:00:00Z",
+  "pickup_note": "自提交付须输入买家订单中出示的 6 位取货凭证码"
+ },
+ "m_inv": {
+  "sku": {
+   "sku_id": "K001",
+   "name": "高等数学（第八版）上册",
+   "attrs_text": "版本=第八版｜册次=上册",
+   "stock": 39,
+   "price": 6000,
+   "status": "on_sale"
+  },
+  "totals": {
+   "sale_qty": 29,
+   "restock_qty": 0,
+   "loss_qty": 0,
+   "gain_qty": 0
+  },
+  "movements": [
+   {
+    "movement_id": "M3a26e574e6e746",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-12-23T03:02:56Z",
+    "biz_date": "2026-12-23",
+    "ref_order_id": "O86040dcedd5348",
+    "ref_line_id": "L3743b859cdab4c",
+    "operator_name": "林小满"
+   },
+   {
+    "movement_id": "MH000001651S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-12-11T10:35:00Z",
+    "biz_date": "2026-12-11",
+    "ref_order_id": "OH00000165",
+    "ref_line_id": "LH000001651",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000000381S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-11-24T04:00:00Z",
+    "biz_date": "2026-11-24",
+    "ref_order_id": "OH00000038",
+    "ref_line_id": "LH000000381",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000002351S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-10-17T10:29:00Z",
+    "biz_date": "2026-10-17",
+    "ref_order_id": "OH00000235",
+    "ref_line_id": "LH000002351",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000001911S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -2,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-09-27T13:40:00Z",
+    "biz_date": "2026-09-27",
+    "ref_order_id": "OH00000191",
+    "ref_line_id": "LH000001911",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000000451S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-09-25T12:48:00Z",
+    "biz_date": "2026-09-25",
+    "ref_order_id": "OH00000045",
+    "ref_line_id": "LH000000451",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000000641S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-09-25T06:06:00Z",
+    "biz_date": "2026-09-25",
+    "ref_order_id": "OH00000064",
+    "ref_line_id": "LH000000641",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "Mb36a2bd8b01d40",
+    "type": "init",
+    "type_label": "期初建账",
+    "qty": 40,
+    "note": "示例数据初始库存",
+    "created_at": "2026-09-24T03:02:55Z",
+    "biz_date": "2026-09-24",
+    "ref_order_id": null,
+    "ref_line_id": null,
+    "operator_name": "系统"
+   },
+   {
+    "movement_id": "MH000000681S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-09-23T03:58:00Z",
+    "biz_date": "2026-09-23",
+    "ref_order_id": "OH00000068",
+    "ref_line_id": "LH000000681",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000000301S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-09-16T05:05:00Z",
+    "biz_date": "2026-09-16",
+    "ref_order_id": "OH00000030",
+    "ref_line_id": "LH000000301",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000003351S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-09-16T01:55:00Z",
+    "biz_date": "2026-09-16",
+    "ref_order_id": "OH00000335",
+    "ref_line_id": "LH000003351",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000002371S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-09-08T04:33:00Z",
+    "biz_date": "2026-09-08",
+    "ref_order_id": "OH00000237",
+    "ref_line_id": "LH000002371",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000000201S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-08-16T03:40:00Z",
+    "biz_date": "2026-08-16",
+    "ref_order_id": "OH00000020",
+    "ref_line_id": "LH000000201",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000003491S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-07-19T04:51:00Z",
+    "biz_date": "2026-07-19",
+    "ref_order_id": "OH00000349",
+    "ref_line_id": "LH000003491",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000001771S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-07-13T08:24:00Z",
+    "biz_date": "2026-07-13",
+    "ref_order_id": "OH00000177",
+    "ref_line_id": "LH000001771",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000003471S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-06-27T08:18:00Z",
+    "biz_date": "2026-06-27",
+    "ref_order_id": "OH00000347",
+    "ref_line_id": "LH000003471",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000000781S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-05-05T12:03:00Z",
+    "biz_date": "2026-05-05",
+    "ref_order_id": "OH00000078",
+    "ref_line_id": "LH000000781",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000002631S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-03-29T05:24:00Z",
+    "biz_date": "2026-03-29",
+    "ref_order_id": "OH00000263",
+    "ref_line_id": "LH000002631",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000000511S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-03-23T08:45:00Z",
+    "biz_date": "2026-03-23",
+    "ref_order_id": "OH00000051",
+    "ref_line_id": "LH000000511",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000000251S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-02-26T13:39:00Z",
+    "biz_date": "2026-02-26",
+    "ref_order_id": "OH00000025",
+    "ref_line_id": "LH000000251",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000002271S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-02-25T09:39:00Z",
+    "biz_date": "2026-02-25",
+    "ref_order_id": "OH00000227",
+    "ref_line_id": "LH000002271",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000000171S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-02-12T02:34:00Z",
+    "biz_date": "2026-02-12",
+    "ref_order_id": "OH00000017",
+    "ref_line_id": "LH000000171",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000001981S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2026-02-10T00:19:00Z",
+    "biz_date": "2026-02-10",
+    "ref_order_id": "OH00000198",
+    "ref_line_id": "LH000001981",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000002831S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -2,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2025-11-06T12:05:00Z",
+    "biz_date": "2025-11-06",
+    "ref_order_id": "OH00000283",
+    "ref_line_id": "LH000002831",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000003381S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2025-11-06T00:19:00Z",
+    "biz_date": "2025-11-06",
+    "ref_order_id": "OH00000338",
+    "ref_line_id": "LH000003381",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000000361S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2025-10-10T00:45:00Z",
+    "biz_date": "2025-10-10",
+    "ref_order_id": "OH00000036",
+    "ref_line_id": "LH000000361",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000002431S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2025-09-18T12:54:00Z",
+    "biz_date": "2025-09-18",
+    "ref_order_id": "OH00000243",
+    "ref_line_id": "LH000002431",
+    "operator_name": "历史导入"
+   },
+   {
+    "movement_id": "MH000003201S",
+    "type": "sale",
+    "type_label": "销售扣减",
+    "qty": -1,
+    "note": "支付成功，扣减可售量",
+    "created_at": "2025-09-15T01:51:00Z",
+    "biz_date": "2025-09-15",
+    "ref_order_id": "OH00000320",
+    "ref_line_id": "LH000003201",
+    "operator_name": "历史导入"
+   }
+  ]
+ },
+ "m_as": {
+  "items": [
+   {
+    "after_sale_id": "ASc390294910c74b",
+    "order_id": "O57b3d7c5a6da4b",
+    "line_id": "L29261b1f844f4f",
+    "sub_id": "SO8a343836359d47",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "buyer_id": "U-DEMO-01",
+    "buyer_name": "林小满",
+    "reason": "规格拍错",
+    "evidence_ids": [],
+    "status": "refunded",
+    "status_label": "已退款",
+    "apply_amount": 2000,
+    "refund_amount": 2000,
+    "conclusion": "退货退款完成，按原实付金额退回",
+    "reject_reason": null,
+    "inspection": "good",
+    "inspection_note": null,
+    "applied_at": "2026-12-23T03:03:06Z",
+    "reviewed_at": "2026-12-23T03:03:06Z",
+    "reviewed_by_name": "周明",
+    "approved_at": "2026-12-23T03:03:06Z",
+    "received_at": "2026-12-23T03:03:06Z",
+    "received_by_name": "周明",
+    "refunded_at": "2026-12-23T03:03:06Z",
+    "refund_id": "R4a38704e30ad4b",
+    "appeal": null,
+    "review": null,
+    "history": [
+     {
+      "status": "pending_review",
+      "status_label": "待审",
+      "at": "2026-12-23T03:03:06Z",
+      "by_name": "林小满",
+      "role": "buyer",
+      "note": "买家提交退货申请"
+     },
+     {
+      "status": "approved",
+      "status_label": "待退货",
+      "at": "2026-12-23T03:03:06Z",
+      "by_name": "周明",
+      "role": "merchant",
+      "note": "商家审核同意退货，待买家退回商品"
+     },
+     {
+      "status": "received",
+      "status_label": "已收到退货",
+      "at": "2026-12-23T03:03:06Z",
+      "by_name": "周明",
+      "role": "merchant",
+      "note": "确认收到退货，验收完好，已回补可售库存"
+     },
+     {
+      "status": "refunded",
+      "status_label": "已退款",
+      "at": "2026-12-23T03:03:06Z",
+      "by_name": "周明",
+      "role": "merchant",
+      "note": "退款 ¥20.00 已退回（原实付）"
+     }
+    ],
+    "line_snapshot": {
+     "line_id": "L29261b1f844f4f",
+     "order_id": "O57b3d7c5a6da4b",
+     "sub_id": "SO8a343836359d47",
+     "store_id": "S001",
+     "store_name": "知行书店",
+     "sku_id": "K56b18b0f2d6a4d",
+     "name": "AT07完好退货11030370",
+     "attrs_text": "批次=11030370",
+     "qty": 1,
+     "unit_price": 2000,
+     "original_amount": 2000,
+     "discount_share": 0,
+     "paid_amount": 2000,
+     "pay_time": "2026-12-23T03:03:06Z",
+     "delivered_at": "2026-12-23T03:03:06Z",
+     "delivered_by_name": "周明"
+    },
+    "created_at": "2026-12-23T03:03:06Z"
+   }
+  ],
+  "total": 5,
+  "page": 1,
+  "size": 1,
+  "pages": 5,
+  "counts": {
+   "all": 5,
+   "pending_review": 0,
+   "approved": 1,
+   "received": 0,
+   "rejected": 0,
+   "reviewing": 0,
+   "refunded": 3
+  }
+ },
+ "m_stocktakes": {
+  "items": [
+   {
+    "stocktake_id": "ST04c8ca5e976d4d",
+    "sku_id": "K23aa7125110347",
+    "sku_name": "AT10保温杯11030370",
+    "attrs_text": "批次=11030370",
+    "status": "confirmed",
+    "status_label": "已确认",
+    "start_stock": 5,
+    "current_book": 3,
+    "physical_qty": 4,
+    "diff": -1,
+    "reason": "柜台破损一件",
+    "created_at": "2026-12-23T03:03:07Z",
+    "confirmed_at": "2026-12-23T03:03:07Z",
+    "created_by_name": "周明",
+    "confirmed_by_name": "周明"
+   }
+  ],
+  "total": 2,
+  "page": 1,
+  "size": 1,
+  "pages": 2
+ },
+ "m_refunds": {
+  "items": [
+   {
+    "refund_id": "R4a38704e30ad4b",
+    "order_id": "O57b3d7c5a6da4b",
+    "line_id": "L29261b1f844f4f",
+    "sub_id": "SO8a343836359d47",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "buyer_id": "U-DEMO-01",
+    "buyer_name": "林小满",
+    "amount": 2000,
+    "kind": "return",
+    "kind_label": "退货退款",
+    "status": "success",
+    "status_label": "退款成功",
+    "after_sale_id": "ASc390294910c74b",
+    "reason": "规格拍错",
+    "note": "退货退款：按原实付金额整行退回",
+    "attempt": 1,
+    "created_at": "2026-12-23T03:03:06Z",
+    "biz_date": "2026-12-23",
+    "pay_date": "2026-12-23",
+    "retried_at": null,
+    "operator_id": "U-DEMO-04",
+    "operator_name": "周明"
+   }
+  ],
+  "total": 10,
+  "page": 1,
+  "size": 1,
+  "pages": 10,
+  "failed_count": 0
+ },
+ "ops_overview": {
+  "counts": {
+   "orders_total": 426,
+   "orders_paid": 421,
+   "orders_by_batch": {
+    "hist-2025秋": 133,
+    "hist-2026春": 130,
+    "hist-2026秋": 137,
+    "live": 26
+   },
+   "refunds_success": 38,
+   "users": 2010,
+   "stores": 3,
+   "stores_open": 3,
+   "skus": 65,
+   "skus_on_sale": 63,
+   "pending_suborders": 27,
+   "open_after_sales": 2,
+   "disputes_reviewing": 0,
+   "media": 46
+  },
+  "amounts": {
+   "paid_total": 4791511,
+   "refunded_total": 345029,
+   "net_total": 4446482
+  },
+  "recent_orders": [
+   {
+    "order_id": "O8e40793bbeda49",
+    "buyer_name": "林小满",
+    "paid_amount": 9000,
+    "status": "paid",
+    "status_label": "已付款",
+    "created_at": "2026-12-25T01:00:00Z",
+    "pay_time": "2026-12-25T01:00:00Z",
+    "campus": "东校区",
+    "store_ids": [
+     "S001",
+     "S002"
+    ]
+   },
+   {
+    "order_id": "O5c20a99041d44c",
+    "buyer_name": "林小满",
+    "paid_amount": 9000,
+    "status": "partially_refunded",
+    "status_label": "部分退款",
+    "created_at": "2026-12-24T02:00:00Z",
+    "pay_time": "2026-12-24T02:00:00Z",
+    "campus": "东校区",
+    "store_ids": [
+     "S001",
+     "S002"
+    ]
+   },
+   {
+    "order_id": "Ofbfae2021b2149",
+    "buyer_name": "林小满",
+    "paid_amount": 5000,
+    "status": "paid",
+    "status_label": "已付款",
+    "created_at": "2026-12-23T03:03:07Z",
+    "pay_time": "2026-12-23T03:03:07Z",
+    "campus": "东校区",
+    "store_ids": [
+     "S001"
+    ]
+   },
+   {
+    "order_id": "O9791719ee5d74e",
+    "buyer_name": "林小满",
+    "paid_amount": 5000,
+    "status": "paid",
+    "status_label": "已付款",
+    "created_at": "2026-12-23T03:03:07Z",
+    "pay_time": "2026-12-23T03:03:07Z",
+    "campus": "东校区",
+    "store_ids": [
+     "S001"
+    ]
+   },
+   {
+    "order_id": "O8bc0da2c85b748",
+    "buyer_name": "林小满",
+    "paid_amount": 2500,
+    "status": "paid",
+    "status_label": "已付款",
+    "created_at": "2026-12-23T03:03:07Z",
+    "pay_time": "2026-12-23T03:03:07Z",
+    "campus": "东校区",
+    "store_ids": [
+     "S003"
+    ]
+   },
+   {
+    "order_id": "O3029bf0fa2554b",
+    "buyer_name": "林小满",
+    "paid_amount": 5000,
+    "status": "paid",
+    "status_label": "已付款",
+    "created_at": "2026-12-23T03:03:07Z",
+    "pay_time": "2026-12-23T03:03:07Z",
+    "campus": "东校区",
+    "store_ids": [
+     "S001",
+     "S002"
+    ]
+   }
+  ],
+  "stores": [
+   {
+    "store_id": "S001",
+    "name": "知行书店",
+    "campus": "东校区",
+    "status": "open",
+    "status_label": "营业中",
+    "pickup_point": "东校区图书馆一层大厅服务台",
+    "delivery_modes": [
+     "pickup",
+     "delivery"
+    ],
+    "description": "教材、教辅与文具，开学季备货充足。",
+    "owner_id": "U-DEMO-04",
+    "status_reason": null,
+    "status_changed_at": null,
+    "sku_count": 37,
+    "pending_suborders": 16,
+    "open_after_sales": 1
+   },
+   {
+    "store_id": "S002",
+    "name": "拾光数码",
+    "campus": "东校区",
+    "status": "open",
+    "status_label": "营业中",
+    "pickup_point": "东校区学生活动中心西门取货点",
+    "delivery_modes": [
+     "pickup",
+     "delivery"
+    ],
+    "description": "数码配件与宿舍数码好物。",
+    "owner_id": "U-DEMO-06",
+    "status_reason": null,
+    "status_changed_at": null,
+    "sku_count": 17,
+    "pending_suborders": 8,
+    "open_after_sales": 1
+   },
+   {
+    "store_id": "S003",
+    "name": "栖木生活馆",
+    "campus": "西校区",
+    "status": "open",
+    "status_label": "营业中",
+    "pickup_point": "西校区第三食堂南侧服务点",
+    "delivery_modes": [
+     "pickup",
+     "delivery"
+    ],
+    "description": "生活用品与日用百货。",
+    "owner_id": "U-DEMO-07",
+    "status_reason": "恢复营业",
+    "status_changed_at": "2026-12-23T03:03:07Z",
+    "sku_count": 11,
+    "pending_suborders": 3,
+    "open_after_sales": 0
+   }
+  ],
+  "clock": {
+   "now": "2026-12-23T03:03:33Z",
+   "server_now": "2026-12-23T03:03:33Z",
+   "mode": "real",
+   "fixed_at": null,
+   "offset_seconds": 0,
+   "updated_by": "韩清",
+   "updated_at": "2026-12-23T03:03:07Z",
+   "timezone": "UTC+8（业务日期按 UTC+8 自然日划分）"
+  }
+ },
+ "ops_stores": {
+  "items": [
+   {
+    "store_id": "S001",
+    "name": "知行书店",
+    "campus": "东校区",
+    "status": "open",
+    "status_label": "营业中",
+    "pickup_point": "东校区图书馆一层大厅服务台",
+    "delivery_modes": [
+     "pickup",
+     "delivery"
+    ],
+    "description": "教材、教辅与文具，开学季备货充足。",
+    "owner_id": "U-DEMO-04",
+    "status_reason": null,
+    "status_changed_at": null,
+    "sku_count": 37,
+    "pending_suborders": 16,
+    "open_after_sales": 1
+   },
+   {
+    "store_id": "S002",
+    "name": "拾光数码",
+    "campus": "东校区",
+    "status": "open",
+    "status_label": "营业中",
+    "pickup_point": "东校区学生活动中心西门取货点",
+    "delivery_modes": [
+     "pickup",
+     "delivery"
+    ],
+    "description": "数码配件与宿舍数码好物。",
+    "owner_id": "U-DEMO-06",
+    "status_reason": null,
+    "status_changed_at": null,
+    "sku_count": 17,
+    "pending_suborders": 8,
+    "open_after_sales": 1
+   },
+   {
+    "store_id": "S003",
+    "name": "栖木生活馆",
+    "campus": "西校区",
+    "status": "open",
+    "status_label": "营业中",
+    "pickup_point": "西校区第三食堂南侧服务点",
+    "delivery_modes": [
+     "pickup",
+     "delivery"
+    ],
+    "description": "生活用品与日用百货。",
+    "owner_id": "U-DEMO-07",
+    "status_reason": "恢复营业",
+    "status_changed_at": "2026-12-23T03:03:07Z",
+    "sku_count": 11,
+    "pending_suborders": 3,
+    "open_after_sales": 0
+   }
+  ]
+ },
+ "ops_reconcile": {
+  "params": {
+   "campus": "全部",
+   "pay_from": "2026-12-01",
+   "pay_to": "2026-12-31",
+   "cutoff": "2026-12-23T03:03:33Z",
+   "generated_at": "2026-12-23T03:03:33Z"
+  },
+  "summary": {
+   "order_count": 40,
+   "paid_total": 332611,
+   "period_refund_total": 63254,
+   "cum_refund_total": 63254,
+   "net_total": 269357,
+   "by_store": [
+    {
+     "store_id": "S001",
+     "store_name": "知行书店",
+     "paid": 106497,
+     "refund_period": 9566,
+     "refund_cum": 9566,
+     "net": 96931,
+     "order_count": 28
+    },
+    {
+     "store_id": "S002",
+     "store_name": "拾光数码",
+     "paid": 167766,
+     "refund_period": 45750,
+     "refund_cum": 45750,
+     "net": 122016,
+     "order_count": 16
+    },
+    {
+     "store_id": "S003",
+     "store_name": "栖木生活馆",
+     "paid": 58348,
+     "refund_period": 7938,
+     "refund_cum": 7938,
+     "net": 50410,
+     "order_count": 9
+    }
+   ]
+  },
+  "rows": [
+   {
+    "order_id": "O8e40793bbeda49",
+    "pay_time": "2026-12-25T01:00:00Z",
+    "pay_date": "2026-12-25",
+    "campus": "东校区",
+    "buyer_name": "林小满",
+    "paid_amount": 9000,
+    "total_original": 10000,
+    "discount_total": 1000,
+    "promo_name": "开学季·跨店满100减10",
+    "order_status": "paid",
+    "refund_period": 0,
+    "refund_cum": 0,
+    "net": 9000,
+    "refund_count": 0,
+    "stores": [
+     {
+      "store_id": "S001",
+      "store_name": "知行书店",
+      "paid": 5400,
+      "refund_period": 0,
+      "refund_cum": 0,
+      "net": 5400
+     },
+     {
+      "store_id": "S002",
+      "store_name": "拾光数码",
+      "paid": 3600,
+      "refund_period": 0,
+      "refund_cum": 0,
+      "net": 3600
+     }
+    ],
+    "line_count": 2
+   },
+   {
+    "order_id": "O5c20a99041d44c",
+    "pay_time": "2026-12-24T02:00:00Z",
+    "pay_date": "2026-12-24",
+    "campus": "东校区",
+    "buyer_name": "林小满",
+    "paid_amount": 9000,
+    "total_original": 10000,
+    "discount_total": 1000,
+    "promo_name": "开学季·跨店满100减10",
+    "order_status": "partially_refunded",
+    "refund_period": 0,
+    "refund_cum": 0,
+    "net": 9000,
+    "refund_count": 1,
+    "stores": [
+     {
+      "store_id": "S001",
+      "store_name": "知行书店",
+      "paid": 5400,
+      "refund_period": 0,
+      "refund_cum": 0,
+      "net": 5400
+     },
+     {
+      "store_id": "S002",
+      "store_name": "拾光数码",
+      "paid": 3600,
+      "refund_period": 0,
+      "refund_cum": 0,
+      "net": 3600
+     }
+    ],
+    "line_count": 2
+   },
+   {
+    "order_id": "Ofbfae2021b2149",
+    "pay_time": "2026-12-23T03:03:07Z",
+    "pay_date": "2026-12-23",
+    "campus": "东校区",
+    "buyer_name": "林小满",
+    "paid_amount": 5000,
+    "total_original": 5000,
+    "discount_total": 0,
+    "promo_name": null,
+    "order_status": "paid",
+    "refund_period": 0,
+    "refund_cum": 0,
+    "net": 5000,
+    "refund_count": 0,
+    "stores": [
+     {
+      "store_id": "S001",
+      "store_name": "知行书店",
+      "paid": 5000,
+      "refund_period": 0,
+      "refund_cum": 0,
+      "net": 5000
+     }
+    ],
+    "line_count": 1
+   },
+   {
+    "order_id": "Oae7024f22d404a",
+    "pay_time": "2026-12-23T03:03:07Z",
+    "pay_date": "2026-12-23",
+    "campus": "东校区",
+    "buyer_name": "林小满",
+    "paid_amount": 1111,
+    "total_original": 1111,
+    "discount_total": 0,
+    "promo_name": null,
+    "order_status": "paid",
+    "refund_period": 0,
+    "refund_cum": 0,
+    "net": 1111,
+    "refund_count": 0,
+    "stores": [
+     {
+      "store_id": "S001",
+      "store_name": "知行书店",
+      "paid": 1111,
+      "refund_period": 0,
+      "refund_cum": 0,
+      "net": 1111
+     }
+    ],
+    "line_count": 1
+   },
+   {
+    "order_id": "O9791719ee5d74e",
+    "pay_time": "2026-12-23T03:03:07Z",
+    "pay_date": "2026-12-23",
+    "campus": "东校区",
+    "buyer_name": "林小满",
+    "paid_amount": 5000,
+    "total_original": 5000,
+    "discount_total": 0,
+    "promo_name": null,
+    "order_status": "paid",
+    "refund_period": 0,
+    "refund_cum": 0,
+    "net": 5000,
+    "refund_count": 0,
+    "stores": [
+     {
+      "store_id": "S001",
+      "store_name": "知行书店",
+      "paid": 5000,
+      "refund_period": 0,
+      "refund_cum": 0,
+      "net": 5000
+     }
+    ],
+    "line_count": 1
+   },
+   {
+    "order_id": "O8bc0da2c85b748",
+    "pay_time": "2026-12-23T03:03:07Z",
+    "pay_date": "2026-12-23",
+    "campus": "东校区",
+    "buyer_name": "林小满",
+    "paid_amount": 2500,
+    "total_original": 2500,
+    "discount_total": 0,
+    "promo_name": null,
+    "order_status": "paid",
+    "refund_period": 0,
+    "refund_cum": 0,
+    "net": 2500,
+    "refund_count": 0,
+    "stores": [
+     {
+      "store_id": "S003",
+      "store_name": "栖木生活馆",
+      "paid": 2500,
+      "refund_period": 0,
+      "refund_cum": 0,
+      "net": 2500
+     }
+    ],
+    "line_count": 1
+   },
+   {
+    "order_id": "O3029bf0fa2554b",
+    "pay_time": "2026-12-23T03:03:07Z",
+    "pay_date": "2026-12-23",
+    "campus": "东校区",
+    "buyer_name": "林小满",
+    "paid_amount": 5000,
+    "total_original": 5000,
+    "discount_total": 0,
+    "promo_name": null,
+    "order_status": "paid",
+    "refund_period": 0,
+    "refund_cum": 0,
+    "net": 5000,
+    "refund_count": 0,
+    "stores": [
+     {
+      "store_id": "S001",
+      "store_name": "知行书店",
+      "paid": 3000,
+      "refund_period": 0,
+      "refund_cum": 0,
+      "net": 3000
+     },
+     {
+      "store_id": "S002",
+      "store_name": "拾光数码",
+      "paid": 2000,
+      "refund_period": 0,
+      "refund_cum": 0,
+      "net": 2000
+     }
+    ],
+    "line_count": 2
+   },
+   {
+    "order_id": "O5eac50a3efd645",
+    "pay_time": "2026-12-23T03:03:06Z",
+    "pay_date": "2026-12-23",
+    "campus": "东校区",
+    "buyer_name": "林小满",
+    "paid_amount": 2800,
+    "total_original": 2800,
+    "discount_total": 0,
+    "promo_name": null,
+    "order_status": "paid",
+    "refund_period": 0,
+    "refund_cum": 0,
+    "net": 2800,
+    "refund_count": 0,
+    "stores": [
+     {
+      "store_id": "S001",
+      "store_name": "知行书店",
+      "paid": 2800,
+      "refund_period": 0,
+      "refund_cum": 0,
+      "net": 2800
+     }
+    ],
+    "line_count": 1
+   },
+   {
+    "order_id": "O57b3d7c5a6da4b",
+    "pay_time": "2026-12-23T03:03:06Z",
+    "pay_date": "2026-12-23",
+    "campus": "东校区",
+    "buyer_name": "林小满",
+    "paid_amount": 2000,
+    "total_original": 2000,
+    "discount_total": 0,
+    "promo_name": null,
+    "order_status": "refunded",
+    "refund_period": 2000,
+    "refund_cum": 2000,
+    "net": 0,
+    "refund_count": 1,
+    "stores": [
+     {
+      "store_id": "S001",
+      "store_name": "知行书店",
+      "paid": 2000,
+      "refund_period": 2000,
+      "refund_cum": 2000,
+      "net": 0
+     }
+    ],
+    "line_count": 1
+   },
+   {
+    "order_id": "O40c1f5b388a841",
+    "pay_time": "2026-12-23T03:03:06Z",
+    "pay_date": "2026-12-23",
+    "campus": "东校区",
+    "buyer_name": "林小满",
+    "paid_amount": 3000,
+    "total_original": 3000,
+    "discount_total": 0,
+    "promo_name": null,
+    "order_status": "paid",
+    "refund_period": 0,
+    "refund_cum": 0,
+    "net": 3000,
+    "refund_count": 0,
+    "stores": [
+     {
+      "store_id": "S001",
+      "store_name": "知行书店",
+      "paid": 3000,
+      "refund_period": 0,
+      "refund_cum": 0,
+      "net": 3000
+     }
+    ],
+    "line_count": 1
+   }
+  ],
+  "pagination": {
+   "page": 1,
+   "size": 10,
+   "total": 40,
+   "pages": 4
+  }
+ },
+ "ops_clock": {
+  "now": "2026-12-23T03:03:33Z",
+  "server_now": "2026-12-23T03:03:33Z",
+  "mode": "real",
+  "fixed_at": null,
+  "offset_seconds": 0,
+  "updated_by": "韩清",
+  "updated_at": "2026-12-23T03:03:07Z",
+  "timezone": "UTC+8（业务日期按 UTC+8 自然日划分）"
+ },
+ "ops_scale": {
+  "counts": {
+   "orders": 426,
+   "paid_orders": 421,
+   "order_lines": 755,
+   "sub_orders": 579,
+   "refunds": 38,
+   "refunds_success": 38,
+   "after_sales": 18,
+   "stock_movements": 851,
+   "users": 2010,
+   "skus": 65,
+   "stores": 3,
+   "media": 46,
+   "notifications": 101,
+   "audit_logs": 198
+  },
+  "orders_by_batch": {
+   "hist-2025秋": {
+    "orders": 133,
+    "paid_amount": 1565600
+   },
+   "hist-2026春": {
+    "orders": 130,
+    "paid_amount": 1549500
+   },
+   "hist-2026秋": {
+    "orders": 137,
+    "paid_amount": 1605900
+   },
+   "live": {
+    "orders": 26,
+    "paid_amount": 110110
+   }
+  },
+  "import_batches": [
+   {
+    "batch_id": "hist-2026春",
+    "kind": "history",
+    "description": "hist-2026春 历史订单批次（130 单）",
+    "params": {
+     "total_orders": 130,
+     "students": 2000,
+     "rng_seed": 20261223,
+     "date_range": [
+      "2025-09-01",
+      "2026-12-21"
+     ],
+     "note": "开学季（9/2/3 月）权重 3.2，寒暑假 0.45，周末 1.25；约 1.2% 为未付款关闭"
+    },
+    "expected": 130,
+    "inserted": 130,
+    "rejected": 0,
+    "reasons": [],
+    "created_at": "2026-12-23T03:03:02Z",
+    "duration_ms": 6043
+   },
+   {
+    "batch_id": "hist-2025秋",
+    "kind": "history",
+    "description": "hist-2025秋 历史订单批次（133 单）",
+    "params": {
+     "total_orders": 133,
+     "students": 2000,
+     "rng_seed": 20261223,
+     "date_range": [
+      "2025-09-01",
+      "2026-12-21"
+     ],
+     "note": "开学季（9/2/3 月）权重 3.2，寒暑假 0.45，周末 1.25；约 1.2% 为未付款关闭"
+    },
+    "expected": 133,
+    "inserted": 133,
+    "rejected": 0,
+    "reasons": [],
+    "created_at": "2026-12-23T03:03:02Z",
+    "duration_ms": 6043
+   },
+   {
+    "batch_id": "hist-2026秋",
+    "kind": "history",
+    "description": "hist-2026秋 历史订单批次（137 单）",
+    "params": {
+     "total_orders": 137,
+     "students": 2000,
+     "rng_seed": 20261223,
+     "date_range": [
+      "2025-09-01",
+      "2026-12-21"
+     ],
+     "note": "开学季（9/2/3 月）权重 3.2，寒暑假 0.45，周末 1.25；约 1.2% 为未付款关闭"
+    },
+    "expected": 137,
+    "inserted": 137,
+    "rejected": 0,
+    "reasons": [],
+    "created_at": "2026-12-23T03:03:02Z",
+    "duration_ms": 6043
+   },
+   {
+    "batch_id": "demo-20261223",
+    "kind": "demo",
+    "description": "演示账号、店铺、规格、优惠、示例媒体与一张跨店待交付样例订单",
+    "params": {
+     "accounts": 9,
+     "stores": 3,
+     "skus": 32,
+     "promotions": 2
+    },
+    "expected": 44,
+    "inserted": 44,
+    "rejected": 0,
+    "reasons": [],
+    "created_at": "2026-12-23T03:02:55Z",
+    "duration_ms": 0
+   }
+  ],
+  "note": "以订单为主要计数单位；相同记录的备份、缓存键与重复副本不计入。历史批次与现场新建数据按 batch 字段区分。"
+ },
+ "ops_fulfill": {
+  "params": {
+   "store_id": "全部",
+   "date_from": "2026-09-01",
+   "date_to": "2026-09-03",
+   "days": 3
+  },
+  "rows": [
+   {
+    "date": "2026-09-01",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "total": 0,
+    "pending_delivery": 0,
+    "delivered": 0,
+    "cancelled": 0,
+    "other": 0,
+    "paid": 0
+   },
+   {
+    "date": "2026-09-02",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "total": 1,
+    "pending_delivery": 0,
+    "delivered": 1,
+    "cancelled": 0,
+    "other": 0,
+    "paid": 3933
+   },
+   {
+    "date": "2026-09-03",
+    "store_id": "S001",
+    "store_name": "知行书店",
+    "total": 1,
+    "pending_delivery": 0,
+    "delivered": 1,
+    "cancelled": 0,
+    "other": 0,
+    "paid": 10862
+   },
+   {
+    "date": "2026-09-01",
+    "store_id": "S002",
+    "store_name": "拾光数码",
+    "total": 0,
+    "pending_delivery": 0,
+    "delivered": 0,
+    "cancelled": 0,
+    "other": 0,
+    "paid": 0
+   },
+   {
+    "date": "2026-09-02",
+    "store_id": "S002",
+    "store_name": "拾光数码",
+    "total": 1,
+    "pending_delivery": 0,
+    "delivered": 1,
+    "cancelled": 0,
+    "other": 0,
+    "paid": 1867
+   },
+   {
+    "date": "2026-09-03",
+    "store_id": "S002",
+    "store_name": "拾光数码",
+    "total": 1,
+    "pending_delivery": 0,
+    "delivered": 1,
+    "cancelled": 0,
+    "other": 0,
+    "paid": 4200
+   },
+   {
+    "date": "2026-09-01",
+    "store_id": "S003",
+    "store_name": "栖木生活馆",
+    "total": 3,
+    "pending_delivery": 0,
+    "delivered": 3,
+    "cancelled": 0,
+    "other": 0,
+    "paid": 32400
+   },
+   {
+    "date": "2026-09-02",
+    "store_id": "S003",
+    "store_name": "栖木生活馆",
+    "total": 1,
+    "pending_delivery": 0,
+    "delivered": 1,
+    "cancelled": 0,
+    "other": 0,
+    "paid": 6800
+   },
+   {
+    "date": "2026-09-03",
+    "store_id": "S003",
+    "store_name": "栖木生活馆",
+    "total": 1,
+    "pending_delivery": 0,
+    "delivered": 1,
+    "cancelled": 0,
+    "other": 0,
+    "paid": 21138
+   }
+  ],
+  "days": [
+   "2026-09-01",
+   "2026-09-02",
+   "2026-09-03"
+  ],
+  "stores": [
+   {
+    "store_id": "S001",
+    "name": "知行书店"
+   },
+   {
+    "store_id": "S002",
+    "name": "拾光数码"
+   },
+   {
+    "store_id": "S003",
+    "name": "栖木生活馆"
+   }
+  ],
+  "summary": {
+   "days": 3,
+   "suborders": 9,
+   "pending_delivery": 0,
+   "delivered": 9,
+   "cancelled": 0,
+   "paid": 81200,
+   "peak_pending": null,
+   "avg_pending_per_day": 0.0
+  }
+ },
+ "ops_disputes": {
+  "items": [],
+  "total": 0,
+  "page": 1,
+  "size": 10,
+  "pages": 0,
+  "counts": {
+   "reviewing": 0,
+   "resolved": 2
+  }
+ },
+ "ops_audit": {
+  "items": [
+   {
+    "_id": "AUDe1407885ffcc41",
+    "obj_type": "order_line",
+    "obj_id": "Lf2ae0c0d999a40",
+    "action": "cancel_out_of_stock",
+    "from_status": "pending_delivery",
+    "to_status": "cancelled",
+    "operator_name": "苏晴",
+    "role": "merchant",
+    "reason": "次日盘点确认缺货",
+    "extra": {
+     "refund_id": "Rc60833b6397f42",
+     "refund_amount": 3600,
+     "refund_status": "success",
+     "restock_qty": 1
+    },
+    "at": "2026-12-25T01:00:00Z"
+   },
+   {
+    "_id": "AUDbe21d5de78a547",
+    "obj_type": "order_line",
+    "obj_id": "Le744aab85ea341",
+    "action": "pay",
+    "from_status": "pending_payment",
+    "to_status": "pending_delivery",
+    "operator_name": "林小满",
+    "role": "buyer",
+    "reason": null,
+    "extra": {},
+    "at": "2026-12-25T01:00:00Z"
+   }
+  ],
+  "total": 198
+ },
+ "ops_batches": {
+  "items": [
+   {
+    "_id": "hist-2026春",
+    "kind": "history",
+    "description": "hist-2026春 历史订单批次（130 单）",
+    "params": {
+     "total_orders": 130,
+     "students": 2000,
+     "rng_seed": 20261223,
+     "date_range": [
+      "2025-09-01",
+      "2026-12-21"
+     ],
+     "note": "开学季（9/2/3 月）权重 3.2，寒暑假 0.45，周末 1.25；约 1.2% 为未付款关闭"
+    },
+    "expected": 130,
+    "inserted": 130,
+    "rejected": 0,
+    "reasons": [],
+    "created_at": "2026-12-23T03:03:02Z",
+    "duration_ms": 6043
+   },
+   {
+    "_id": "hist-2025秋",
+    "kind": "history",
+    "description": "hist-2025秋 历史订单批次（133 单）",
+    "params": {
+     "total_orders": 133,
+     "students": 2000,
+     "rng_seed": 20261223,
+     "date_range": [
+      "2025-09-01",
+      "2026-12-21"
+     ],
+     "note": "开学季（9/2/3 月）权重 3.2，寒暑假 0.45，周末 1.25；约 1.2% 为未付款关闭"
+    },
+    "expected": 133,
+    "inserted": 133,
+    "rejected": 0,
+    "reasons": [],
+    "created_at": "2026-12-23T03:03:02Z",
+    "duration_ms": 6043
+   },
+   {
+    "_id": "hist-2026秋",
+    "kind": "history",
+    "description": "hist-2026秋 历史订单批次（137 单）",
+    "params": {
+     "total_orders": 137,
+     "students": 2000,
+     "rng_seed": 20261223,
+     "date_range": [
+      "2025-09-01",
+      "2026-12-21"
+     ],
+     "note": "开学季（9/2/3 月）权重 3.2，寒暑假 0.45，周末 1.25；约 1.2% 为未付款关闭"
+    },
+    "expected": 137,
+    "inserted": 137,
+    "rejected": 0,
+    "reasons": [],
+    "created_at": "2026-12-23T03:03:02Z",
+    "duration_ms": 6043
+   },
+   {
+    "_id": "demo-20261223",
+    "kind": "demo",
+    "description": "演示账号、店铺、规格、优惠、示例媒体与一张跨店待交付样例订单",
+    "params": {
+     "accounts": 9,
+     "stores": 3,
+     "skus": 32,
+     "promotions": 2
+    },
+    "expected": 44,
+    "inserted": 44,
+    "rejected": 0,
+    "reasons": [],
+    "created_at": "2026-12-23T03:02:55Z",
+    "duration_ms": 0
+   }
+  ]
+ },
+ "meta": {
+  "app_name": "学苑集市 CampusMart",
+  "biz_time": "2026-12-23T03:03:33Z",
+  "server_time": "2026-12-23T03:03:33Z",
+  "campuses": [
+   "东校区",
+   "西校区",
+   "南校区"
+  ],
+  "memory_mode": true,
+  "transactions": false,
+  "db_ok": true,
+  "redis_ok": true,
+  "api_version": "1.0.0"
+ }
+}

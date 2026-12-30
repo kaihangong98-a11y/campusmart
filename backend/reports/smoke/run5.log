@@ -1,0 +1,31 @@
+IDS {"buyOrder":"Od268ab76148d49","sku":"K001","mSku":"K001","sub":"SO9c078468df7844","mAs":"ASH00000007","stake":"STffea19b7badb44","recOrder":"Od268ab76148d49","dispute":"ASH00000264","cartSku":"K001","afterSale":"AS38e9829a758e4a"}
+PASS | 登录页 | login | title=一个校园，多家小店，一次付款。 len=149
+PASS | 买家·商品大厅 | buyer/catalog | title=商品大厅 len=1440
+PASS | 买家·商品详情 | buyer/sku/K001 | title=高等数学（第八版）上册 len=597
+PASS | 买家·购物车 | buyer/cart | title=购物车 len=187
+PASS | 买家·结算台 | buyer/checkout | title=确认订单 len=716
+PASS | 买家·我的订单 | buyer/orders | title=我的订单 len=466
+PASS | 买家·订单详情 | buyer/order/Od268ab76148d49 | title=订单详情 len=860
+PASS | 买家·售后列表 | buyer/after-sales | title=售后与退款 len=231
+PASS | 买家·售后详情 | buyer/after-sale/AS38e9829a758e4a | title=售后进度 len=342
+PASS | 商家·工作台 | merchant/dashboard | title=知行书店 · 店铺工作台 len=669
+PASS | 商家·规格列表 | merchant/skus | title=商品与规格 len=795
+PASS | 商家·规格新建 | merchant/sku/new | title=发布新规格 len=369
+PASS | 商家·规格编辑 | merchant/sku/K001 | title=编辑商品规格 len=1835
+PASS | 商家·订单列表 | merchant/orders | title=订单与交付 len=1207
+PASS | 商家·子单交付 | merchant/suborder/SO9c078468df7844 | title=交付清单 len=603
+PASS | 商家·售后列表 | merchant/after-sales | title=售后处理 len=328
+PASS | 商家·售后详情 | merchant/after-sale/ASH00000007 | title=售后处理 len=837
+PASS | 商家·退款记录 | merchant/refunds | title=退款记录 len=626
+PASS | 商家·盘点列表 | merchant/stocktakes | title=库存盘点 len=268
+PASS | 商家·盘点详情 | merchant/stocktake/STffea19b7badb44 | title=盘点单 len=649
+PASS | 运营·平台总览 | ops/overview | title=平台总览 len=1311
+PASS | 运营·店铺管理 | ops/stores | title=店铺管理 len=454
+PASS | 运营·分店对账 | ops/reconcile | title=分店对账 len=1760
+PASS | 运营·订单追溯 | ops/reconcile/order/Od268ab76148d49 | title=订单行级追溯 len=560
+PASS | 运营·争议复核 | ops/disputes | title=争议复核 len=172
+PASS | 运营·争议详情 | ops/dispute/ASH00000264 | title=争议复核 len=948
+PASS | 运营·业务时钟 | ops/clock | title=业务时钟 len=912
+PASS | 运营·数据统计 | ops/stats | title=数据与统计 len=5681
+
+SUMMARY total=28 skip=0 pass=28 fail=0
