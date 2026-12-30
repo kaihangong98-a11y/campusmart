@@ -1,0 +1,20 @@
+# systemd 服务示例：复制到 /etc/systemd/system/campusmart.service 后按实际路径修改
+#   sudo systemctl daemon-reload && sudo systemctl enable --now campusmart
+[Unit]
+Description=CampusMart Backend (FastAPI)
+After=network-online.target mongod.service redis-server.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=campusmart
+Group=campusmart
+WorkingDirectory=/opt/campusmart/backend
+Environment=PYTHONUNBUFFERED=1
+# 业务配置全部放在 /opt/campusmart/backend/.env（由 start_backend.sh 自动加载）
+ExecStart=/bin/bash /opt/campusmart/backend/scripts/start_backend.sh
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
