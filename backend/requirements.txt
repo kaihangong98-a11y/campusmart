@@ -1,0 +1,9 @@
+# 学苑集市 CampusMart 后端运行依赖（Ubuntu + 已有 MongoDB / Redis）
+# 测试过的版本写在注释中，下限版本即可满足运行需要
+fastapi>=0.110            # 实测 0.168.4
+uvicorn>=0.27             # 实测 0.58.0
+pymongo>=4.6              # 实测 4.20.3
+redis>=5.0                # 实测 8.2.1（redis-py）
+PyJWT>=2.8                # 实测 2.15.1
+python-multipart>=0.0.9   # 实测 0.0.37（媒体文件上传）
+requests>=2.31            # 实测 2.34.2（验收脚本调用接口）
